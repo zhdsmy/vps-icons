@@ -6599,17 +6599,17 @@
         "硅云"
       ],
       "website": "https://www.gystack.com/",
-      "brandColor": "#0049FF",
-      "source": "https://cdn.vpsor.cn/2.0/img/home/20210912_seo_logo.jpg",
+      "brandColor": "#0148FF",
+      "source": "https://cdn.vpsor.cn/2.0/img/banner/footer/logo-foot.png",
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Rebuild the overlapping cyan and blue cloud lobes and the detached dot using the GYStack header artwork and vpsor.cn favicon.",
-        "Deepen the cyan lobe, detached dot and fold for light backgrounds."
+        "Redraw the overlapping three-tone cloud emblem from the official transparent footer logo (cross-checked against the white header logo and SEO logo) using exact baseline-tangent circles (perfect right circle, circular lower-left lobe, detached circular dot) and smooth C1 S-curve overlap boundaries.",
+        "Restore the luminous three-tone bright-cyan (#0ED8F5), sky-blue (#2BBDFC), and cobalt-blue (#0148FF) palette on light surfaces, lift dark-mode cobalt to #4880FF on #111827, and knock out the S-curved overlap in monochrome for crisp silhouette separation."
       ],
       "small": {
         "artwork": "Use the isolated brand mark at sidebar sizes.",
-        "source": "https://cdn.vpsor.cn/2.0/img/home/20210912_seo_logo.jpg"
+        "source": "https://cdn.vpsor.cn/2.0/img/banner/footer/logo-foot.png"
       },
       "variants": {
         "svg": [
