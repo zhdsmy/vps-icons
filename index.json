@@ -994,8 +994,9 @@
         "Preserve the curved forelock spikes, convex brow, jaw notch and flowing mane slits across light, white dark-surface and monochrome variants."
       ],
       "small": {
-        "artwork": "Use the rebuilt primary Stallion horse head mark at 16–32 px (Nano Banana shape reference, verified against official logo).",
-        "source": "https://manage.buyvm.net/assets/img/login/logo.png"
+        "artwork": "Use a simplified Stallion horse head with two wider mane slits and bolder forelock spikes at 16–24 px.",
+        "source": "https://manage.buyvm.net/assets/img/login/logo.png",
+        "maxSize": 24
       },
       "variants": {
         "svg": [
@@ -1187,8 +1188,9 @@
         "Use a single non-overlapping evenodd face cutout with unified nose and muzzle bridge so color and monochrome variants render cleanly on light and dark backgrounds."
       ],
       "small": {
-        "artwork": "Use the rebuilt primary flaming lion mark at 16–32 px (Nano Banana shape reference, verified against official logo).",
-        "source": "https://www.hostdare.com/img/logo.jpg"
+        "artwork": "Use a simplified flaming lion head with an enlarged face cutout and wider right cheek opening at 16–24 px.",
+        "source": "https://www.hostdare.com/img/logo.jpg",
+        "maxSize": 24
       },
       "variants": {
         "svg": [
@@ -7244,7 +7246,7 @@
         "Rebuild the circular circuit-shaped monogram as exact geometric SVG arcs, uniform orthogonal traces and circular terminals against the official DesiVPS wordmark, using a Nano Banana redraw as shape reference."
       ],
       "small": {
-        "artwork": "Use the rebuilt geometric circuit mark with thickened strokes and deeper cyan and teal inks through 32 px (Nano Banana shape reference, verified against official logo).",
+        "artwork": "Use the rebuilt geometric circuit mark with bold outer arcs, thickened circuit lines and higher-contrast cyan and teal through 32 px.",
         "source": "https://www.desivps.com/assets/img/logo.png",
         "maxSize": 32
       },
@@ -7391,8 +7393,9 @@
         "Rebuild the three-part winged R symbol as clean geometric SVG against the official 150 x 150 site favicon PNG, using a Nano Banana redraw as shape reference. Keep charcoal on light surfaces and official lime on dark surfaces."
       ],
       "small": {
-        "artwork": "Use the rebuilt standalone winged R brand mark at 16–32 px (Nano Banana shape reference, verified against official 150 x 150 favicon).",
-        "source": "https://www.rabisu.com/images/favicon.png"
+        "artwork": "Use a bolded winged R mark simplified to two heavy parallel diagonals with wider separation at 16–24 px.",
+        "source": "https://www.rabisu.com/images/favicon.png",
+        "maxSize": 24
       },
       "variants": {
         "svg": [

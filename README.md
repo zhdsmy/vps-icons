@@ -4,9 +4,9 @@
 
 Self-contained cloud, VPS, hosting, and generic infrastructure icons for monitoring dashboards, status pages, directories, and documentation. Load directly via jsDelivr CDN or self-host offline.
 
-当前共收录 **263** 个图标（`vector` 171 · `redrawn` 92；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**139** 个含小尺寸专版）。
+当前共收录 **263** 个图标（`vector` 171 · `redrawn` 92；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**142** 个含小尺寸专版）。
 
-Currently **263** icons (171 `vector`, 92 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **139** compact small masters).
+Currently **263** icons (171 `vector`, 92 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **142** compact small masters).
 
 [![全部图标预览（上：浅色背景，下：深色背景） / All icons on light and dark backgrounds](preview.png)](https://zhdsmy.github.io/vps-icons/preview.html)
 
@@ -212,12 +212,12 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/kamatera.png) | Kamatera | — | [`kamatera`](svg/color/kamatera.svg) | [✓](svg/color-dark/kamatera.svg) | [≤24](svg/small/color/kamatera.svg) | vector | [↗](https://www.kamatera.com/wp-content/themes/kamatera/images/Group%20666.svg) |
 | ![](png/color/24/ionos.png) | IONOS | — | [`ionos`](svg/color/ionos.svg) | [✓](svg/color-dark/ionos.svg) | — | vector | [↗](https://www.ionos.com/favicon.svg) |
 | ![](png/color/24/hostinger.png) | Hostinger | — | [`hostinger`](svg/color/hostinger.svg) | [✓](svg/color-dark/hostinger.svg) | — | vector | [↗](https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/hostinger.svg) |
-| ![](png/color/24/buyvm.png) | BuyVM | — | [`buyvm`](svg/color/buyvm.svg) | [✓](svg/color-dark/buyvm.svg) | — | redrawn | [↗](https://manage.buyvm.net/assets/img/login/logo.png) |
+| ![](png/color/24/buyvm.png) | BuyVM | — | [`buyvm`](svg/color/buyvm.svg) | [✓](svg/color-dark/buyvm.svg) | [≤24](svg/small/color/buyvm.svg) | redrawn | [↗](https://manage.buyvm.net/assets/img/login/logo.png) |
 | ![](png/color/24/hosthatch.png) | HostHatch | — | [`hosthatch`](svg/color/hosthatch.svg) | [✓](svg/color-dark/hosthatch.svg) | [≤24](svg/small/color/hosthatch.svg) | vector | [↗](https://hosthatch.com/images/favicon.svg) |
 | ![](png/color/24/cloudcone.png) | CloudCone | CC | [`cloudcone`](svg/color/cloudcone.svg) | [✓](svg/color-dark/cloudcone.svg) | [≤24](svg/small/color/cloudcone.svg) | redrawn | [↗](https://cloudcone.com/wp-content/uploads/2017/05/cloudcone-logo-full.png) |
 | ![](png/color/24/racknerd.png) | RackNerd | RN | [`racknerd`](svg/color/racknerd.svg) | [✓](svg/color-dark/racknerd.svg) | — | redrawn | [↗](https://www.racknerd.com/favicon.png) |
 | ![](png/color/24/greencloud.png) | GreenCloud | 绿云 | [`greencloud`](svg/color/greencloud.svg) | — | [≤24](svg/small/color/greencloud.svg) | redrawn | [↗](https://greencloudvps.com/img/site/logo.png) |
-| ![](png/color/24/hostdare.png) | HostDare | — | [`hostdare`](svg/color/hostdare.svg) | — | — | redrawn | [↗](https://www.hostdare.com/img/logo.jpg) |
+| ![](png/color/24/hostdare.png) | HostDare | — | [`hostdare`](svg/color/hostdare.svg) | — | [≤24](svg/small/color/hostdare.svg) | redrawn | [↗](https://www.hostdare.com/img/logo.jpg) |
 | ![](png/color/24/v-ps.png) | V.PS | 小秘书 | [`v-ps`](svg/color/v-ps.svg) | [✓](svg/color-dark/v-ps.svg) | [≤24](svg/small/color/v-ps.svg) | vector | [↗](https://v.ps/favicon.svg) |
 | ![](png/color/24/akile.png) | AkileCloud | AK | [`akile`](svg/color/akile.svg) | [✓](svg/color-dark/akile.svg) | [≤24](svg/small/color/akile.svg) | vector | [↗](https://akile.ai/) |
 | ![](png/color/24/bagevm.png) | BageVM | — | [`bagevm`](svg/color/bagevm.svg) | [✓](svg/color-dark/bagevm.svg) | [≤24](svg/small/color/bagevm.svg) | redrawn | [↗](https://www.bagevm.com/templates/bagevm/assets/media/logos/logo-dark.png) |
@@ -388,7 +388,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/halocloud.png) | HaloCloud | — | [`halocloud`](svg/color/halocloud.svg) | [✓](svg/color-dark/halocloud.svg) | [≤24](svg/small/color/halocloud.svg) | redrawn | [↗](https://my.halocloud.net/favicon.ico) |
 | ![](png/color/24/bytevirt.png) | ByteVirt | — | [`bytevirt`](svg/color/bytevirt.svg) | [✓](svg/color-dark/bytevirt.svg) | — | redrawn | [↗](https://t.me/bytevirt) |
 | ![](png/color/24/bestvm.png) | BestVM | 富婆 | [`bestvm`](svg/color/bestvm.svg) | [✓](svg/color-dark/bestvm.svg) | — | redrawn | [↗](https://bestvm.cloud/modules/addons/brand_switcher/assets/bestvm.cloud/logo.png) |
-| ![](png/color/24/rabisu.png) | Rabisu | — | [`rabisu`](svg/color/rabisu.svg) | [✓](svg/color-dark/rabisu.svg) | — | redrawn | [↗](https://www.rabisu.com/images/favicon.png) |
+| ![](png/color/24/rabisu.png) | Rabisu | — | [`rabisu`](svg/color/rabisu.svg) | [✓](svg/color-dark/rabisu.svg) | [≤24](svg/small/color/rabisu.svg) | redrawn | [↗](https://www.rabisu.com/images/favicon.png) |
 | ![](png/color/24/tokyonline.png) | Tokyonline | — | [`tokyonline`](svg/color/tokyonline.svg) | [✓](svg/color-dark/tokyonline.svg) | — | redrawn | [↗](https://www.tokyonline.com/favicon.ico) |
 | ![](png/color/24/yt-net.png) | YT.NET · 云途 | — | [`yt-net`](svg/color/yt-net.svg) | [✓](svg/color-dark/yt-net.svg) | [≤24](svg/small/color/yt-net.svg) | redrawn | [↗](https://yt.net/logo.png) |
 | ![](png/color/24/rfchost.png) | RFCHost | 花卷 | [`rfchost`](svg/color/rfchost.svg) | [✓](svg/color-dark/rfchost.svg) | [≤32](svg/small/color/rfchost.svg) | redrawn | [↗](https://rfchost.com/) |
