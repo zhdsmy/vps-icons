@@ -6342,8 +6342,8 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Redraw the cloud outline and interlocking E2E characters from the official cloud header at authentic bold stroke weights.",
-        "Fit the compact documentation badge to 50 units with opened E2E spacing and a brighter blue on dark surfaces."
+        "Redraw the tall cloud outline and interlocking E-2-E grid from the official 3236x2197 cloud logo using concentric circular domes, bottom-tangent elliptical lower lobes, and uniform orthogonal bar geometry (cross-checked against docs.e2enetworks.com, whose traced SVG had uneven straight edges).",
+        "Retain the official 50-unit documentation tile compact master through 32 px with opened E2E lettering and monochrome cutouts."
       ],
       "small": {
         "source": "https://docs.e2enetworks.com/favicon.svg",
