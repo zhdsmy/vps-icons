@@ -4563,10 +4563,11 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Reconstruct the Latin VNET lettering and the green dot in its diagonal N from the official bilingual header."
+      "Redraw the Latin VNET wordmark (#005BFF) and green diagonal dot (#00CA8F) from the official 300x72 header lockup at 58-unit width, with perpendicular diagonal cuts around the circular dot, a subtly rounded N bottom-right outer corner, and exact concentric circular bottom-left corner arcs on E.",
+      "Lift dark-mode ink to #4F8FFF and #1CE3A6 on #111827, and isolate the enlarged dotted N in the compact master through 32 px."
     ],
     "small": {
-      "artwork": "Isolate the dotted N of the VNET wordmark through 32 px.",
+      "artwork": "Isolate the enlarged dotted N with clean perpendicular clearance around the green dot through 32 px.",
       "source": "https://www.vnet.com/home/images/logo.png"
     },
     "smallMax": 32
