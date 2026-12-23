@@ -388,7 +388,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/halocloud.png) | HaloCloud | — | [`halocloud`](svg/color/halocloud.svg) | [✓](svg/color-dark/halocloud.svg) | [≤24](svg/small/color/halocloud.svg) | redrawn | [↗](https://my.halocloud.net/favicon.ico) |
 | ![](png/color/24/bytevirt.png) | ByteVirt | — | [`bytevirt`](svg/color/bytevirt.svg) | [✓](svg/color-dark/bytevirt.svg) | — | redrawn | [↗](https://t.me/bytevirt) |
 | ![](png/color/24/bestvm.png) | BestVM | 富婆 | [`bestvm`](svg/color/bestvm.svg) | [✓](svg/color-dark/bestvm.svg) | — | redrawn | [↗](https://bestvm.cloud/modules/addons/brand_switcher/assets/bestvm.cloud/logo.png) |
-| ![](png/color/24/rabisu.png) | Rabisu | — | [`rabisu`](svg/color/rabisu.svg) | [✓](svg/color-dark/rabisu.svg) | — | redrawn | [↗](https://www.rabisu.com/favicon.ico) |
+| ![](png/color/24/rabisu.png) | Rabisu | — | [`rabisu`](svg/color/rabisu.svg) | [✓](svg/color-dark/rabisu.svg) | — | redrawn | [↗](https://www.rabisu.com/images/favicon.png) |
 | ![](png/color/24/tokyonline.png) | Tokyonline | — | [`tokyonline`](svg/color/tokyonline.svg) | [✓](svg/color-dark/tokyonline.svg) | — | redrawn | [↗](https://www.tokyonline.com/favicon.ico) |
 | ![](png/color/24/yt-net.png) | YT.NET · 云途 | — | [`yt-net`](svg/color/yt-net.svg) | [✓](svg/color-dark/yt-net.svg) | [≤24](svg/small/color/yt-net.svg) | redrawn | [↗](https://yt.net/logo.png) |
 | ![](png/color/24/rfchost.png) | RFCHost | 花卷 | [`rfchost`](svg/color/rfchost.svg) | [✓](svg/color-dark/rfchost.svg) | [≤32](svg/small/color/rfchost.svg) | redrawn | [↗](https://rfchost.com/) |

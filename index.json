@@ -990,11 +990,11 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Hand-draw the Stallion horse head mark as clean SVG against the 259 x 79 official BuyVM Stallion control panel login logo.",
-        "Provide a white dark-surface variant and monochrome silhouette, compared at 64 px and checked at 16, 24, 32 px."
+        "Rebuild the Stallion horse head mark as clean SVG against the 259 x 79 official BuyVM Stallion control panel login logo, using a Nano Banana redraw as shape reference.",
+        "Preserve the curved forelock spikes, convex brow, jaw notch and flowing mane slits across light, white dark-surface and monochrome variants."
       ],
       "small": {
-        "artwork": "Use the primary Stallion horse head mark at 16 px.",
+        "artwork": "Use the rebuilt primary Stallion horse head mark at 16–32 px (Nano Banana shape reference, verified against official logo).",
         "source": "https://manage.buyvm.net/assets/img/login/logo.png"
       },
       "variants": {
@@ -1183,11 +1183,11 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Hand-draw the flaming lion head mark as clean SVG against the 381 x 115 official website header logo.",
-        "Use an evenodd negative-space cutout for the lion face so color and monochrome variants render cleanly on light and dark backgrounds."
+        "Rebuild the flaming lion head mark as clean SVG against the 381 x 115 official website header logo, using a Nano Banana redraw as shape reference.",
+        "Use a single non-overlapping evenodd face cutout with unified nose and muzzle bridge so color and monochrome variants render cleanly on light and dark backgrounds."
       ],
       "small": {
-        "artwork": "Use the primary flaming lion mark at 16 px.",
+        "artwork": "Use the rebuilt primary flaming lion mark at 16–32 px (Nano Banana shape reference, verified against official logo).",
         "source": "https://www.hostdare.com/img/logo.jpg"
       },
       "variants": {
@@ -4997,11 +4997,11 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Hand-draw the blue head, expression and curling blue-green arms from the mascot in the provider-linked organization avatar. Use just the face at 16–32 px.",
-        "Slightly deepen the light-mode compact face and add brightened color-dark variants for dark surfaces."
+        "Rebuild the blue octopus mascot head, facial expression and six curling blue-green arms as clean SVG against the official organization avatar, using a Nano Banana redraw as shape reference.",
+        "Provide brightened color-dark variants, a full-silhouette monochrome cutout and a compact mascot head at 16–32 px."
       ],
       "small": {
-        "artwork": "Use the isolated mascot head and eye cutouts at 16–32 px.",
+        "artwork": "Use the rebuilt isolated mascot head with bold eye and smile cutouts at 16–32 px (Nano Banana shape reference, verified against official avatar).",
         "source": "https://avatars.githubusercontent.com/u/7524527?v=4&s=512",
         "maxSize": 32
       },
@@ -7241,10 +7241,10 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Isolate the circuit-shaped monogram from the bilingual DesiVPS wordmark. Preserve the two inks and circular terminals."
+        "Rebuild the circular circuit-shaped monogram as exact geometric SVG arcs, uniform orthogonal traces and circular terminals against the official DesiVPS wordmark, using a Nano Banana redraw as shape reference."
       ],
       "small": {
-        "artwork": "Thicken the circuit lines and use deeper cyan and teal through 32 px.",
+        "artwork": "Use the rebuilt geometric circuit mark with thickened strokes and deeper cyan and teal inks through 32 px (Nano Banana shape reference, verified against official logo).",
         "source": "https://www.desivps.com/assets/img/logo.png",
         "maxSize": 32
       },
@@ -7384,15 +7384,15 @@
       ],
       "website": "https://www.rabisu.com",
       "brandColor": "#282828",
-      "source": "https://www.rabisu.com/favicon.ico",
+      "source": "https://www.rabisu.com/images/favicon.png",
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Rebuild the winged R symbol of the site favicon. Use the lime of the header wordmark on dark surfaces."
+        "Rebuild the three-part winged R symbol as clean geometric SVG against the official 150 x 150 site favicon PNG, using a Nano Banana redraw as shape reference. Keep charcoal on light surfaces and official lime on dark surfaces."
       ],
       "small": {
-        "artwork": "Use the standalone brand mark at 16 px.",
-        "source": "https://www.rabisu.com/favicon.ico"
+        "artwork": "Use the rebuilt standalone winged R brand mark at 16–32 px (Nano Banana shape reference, verified against official 150 x 150 favicon).",
+        "source": "https://www.rabisu.com/images/favicon.png"
       },
       "variants": {
         "svg": [

@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g transform="matrix(0.7218092 0 0 0.7218092 -29.815080 2.125368)"><path fill="#147EA8" d="M47 43C45 21 63 4 83 3C104 1 122 16 124 37C127 57 114 76 95 79C70 84 49 69 47 43Z"/><path fill="#3AAAE0" d="M55 35C56 15 75 6 92 8C110 10 121 24 121 40C121 58 108 72 91 74C72 75 54 62 54 45Z"/><ellipse cx="88" cy="44" rx="5" ry="10" fill="#FFFFFF"/><ellipse cx="105" cy="42" rx="5" ry="10" fill="#FFFFFF"/><ellipse cx="90" cy="47" rx="2.5" ry="3.5" fill="#273E62"/><ellipse cx="106" cy="46" rx="2.5" ry="3.5" fill="#273E62"/><path fill="#1A5173" d="M81 60Q94 65 111 55Q102 72 86 66Q81 64 81 60Z"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg-s" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#3FB8EC"/>
+      <stop offset="1" stop-color="#219BD8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="32" cy="32" rx="28" ry="27.5" fill="#1282C6"/>
+  <ellipse cx="34.2" cy="31.6" rx="25.5" ry="25.5" fill="url(#bg-s)"/>
+  <ellipse cx="31.2" cy="27.4" rx="17" ry="15.5" fill="#6ED2F7" fill-opacity="0.36"/>
+  <ellipse cx="26.4" cy="32.4" rx="6.4" ry="9.8" fill="#323E4E"/>
+  <ellipse cx="26.4" cy="32.4" rx="5.2" ry="8.6" fill="#FFFFFF"/>
+  <ellipse cx="26.4" cy="34.4" rx="2.7" ry="3.2" fill="#323E4E"/>
+  <ellipse cx="43.2" cy="32.0" rx="6.4" ry="9.8" fill="#323E4E"/>
+  <ellipse cx="43.2" cy="32.0" rx="5.2" ry="8.6" fill="#FFFFFF"/>
+  <ellipse cx="43.2" cy="34.0" rx="2.7" ry="3.2" fill="#323E4E"/>
+  <path fill="#323E4E" d="M23.6 44.2C29.6 48.6 39.8 48.6 45.8 43.8C42.8 50.2 37.2 52.0 32.8 51.6C28.8 51.2 25.4 48.2 23.6 44.2Z"/>
+</svg>
