@@ -7598,10 +7598,11 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Keep the outlined script wordmark at large sizes and separate its initial Z at small sizes."
+        "Redraw the hand-lettered ZOROCLOUD wordmark and its three slashed O glyphs as clean low-node cubic Beziers with a uniform rounded royal-blue (#004FAC) outline against the official 300 x 60 logo, using Nano Banana redraws as shape reference.",
+        "Lift the outline to #4A96FF in color-dark, render crisp solid letters with evenodd counters in mono, and reuse the exact same opening Z contour for the small-size mark through 32 px."
       ],
       "small": {
-        "artwork": "Use the opening Z of the script wordmark, with its blue outline, through 32 px.",
+        "artwork": "Use the exact redrawn opening Z of the script wordmark with a uniform rounded blue outline through 32 px.",
         "source": "https://my.zorocloud.com/templates/lagom2/assets/img/logo/logo_big.156287152.png",
         "maxSize": 32
       },
