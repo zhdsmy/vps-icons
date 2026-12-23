@@ -4928,10 +4928,11 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Normalize the redrawn S-arrow mark for 32+ px, keep lightened blue in color-dark, and simplify to a bold anti-moire 2-band S-arrow at 16 and 24 px."
+        "Reconstruct the three-stripe folded S-arrow from the official 180 x 180 mark using exact 45-degree parallel bands, smooth circular outer bends, and the official two-tone color placement (bright #0674FF foreground S and deep #033CA9 tucked-under arrow and left-tail bars), with lifted blues in color-dark.",
+        "Provide a simplified bold two-band S-arrow with matching two-tone color placement through 24 px."
       ],
       "small": {
-        "artwork": "Use the simplified bold Servarica S-arrow at 16 and 24 px.",
+        "artwork": "Use the simplified bold two-band ServaRICA S-arrow with official two-tone placement through 24 px.",
         "source": "https://servarica.com/logo-icon.png",
         "maxSize": 24
       },
