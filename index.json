@@ -7145,15 +7145,15 @@
       ],
       "website": "https://lightlayer.net",
       "brandColor": "#1A1A1A",
-      "source": "https://lightlayer.net/favicon.ico",
+      "source": "https://account.lightlayer.net/templates/Lightlayer-2019/dist/images/lightlayer_logo.png",
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Rebuild the narrow upright L and its three warm bands from the provider favicon."
+        "Rebuild the upright L mark from the higher-resolution client-portal logos (lightlayer_logo.png 385x87 and dark-mode lightlayer_logo_white.png 500x113) with exact quarter-circle arcs for the top tip, bottom-left and foot-tip corners, and all three curved warm band boundaries (#F7931E, #F15A24, #ED1C24 over #1A1A1A / #FFFFFF)."
       ],
       "small": {
-        "artwork": "Use a sturdier centered upright L and broader warm bands through 32 px.",
-        "source": "https://lightlayer.net/favicon.ico",
+        "artwork": "Use a sturdier pixel-aligned upright L with broader quarter-circle curved warm bands through 32 px.",
+        "source": "https://account.lightlayer.net/templates/Lightlayer-2019/dist/images/lightlayer_logo.png",
         "maxSize": 32
       },
       "variants": {
