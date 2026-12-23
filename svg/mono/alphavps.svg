@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor"><g transform="matrix(0.3500000 0 0 0.3500000 4.000000 7.675000)"><path d="M80 0L96 27L32 139H0Z"/><path d="M104 42L160 139H128L88 70Z"/><path d="M60 104H100L80 139Z"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <path fill="currentColor" d="M32 7.751L37.6 17.451L15.2 56.249H4Z"/>
+  <path fill="currentColor" d="M40.4 22.301L60 56.249H48.8L34.8 32Z"/>
+  <path fill="currentColor" d="M25 44.124H39L32 56.249Z"/>
+</svg>

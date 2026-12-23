@@ -4795,7 +4795,7 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Isolate and reconstruct the three angled pieces of the A in the official status-page logo."
+        "Reconstruct the three angled A pieces on an exact 60-degree equilateral lattice (1/5 stroke width, 1/10 parallel bevel gap, 1/4 base-aligned inverted triangle) measured against the official 671x140 status-page logo, keeping #2779BD on light and #61A9DF on dark."
       ],
       "small": {
         "artwork": "Use the isolated brand symbol at 16 px.",
