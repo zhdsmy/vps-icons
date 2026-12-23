@@ -7373,10 +7373,11 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Separate the bv tile from the official lockup. Keep both original letter colors and lift the letters for mono."
+        "Geometrically reconstruct the 56-unit rounded navy tile (#192335, 30% circular corner radius) and clean bold geometric lowercase bv letterforms (#FFFFFF and #81A8FE) from the official 560x160 lockup, eliminating prior Potrace tile bulges and the stray notch atop b.",
+        "Preserve the dark navy identity on dark backgrounds by subtly lifting the tile to #22324D with a 2-unit #6E89B5 border and #8DB4FF v; knock bv out of the tile in monochrome."
       ],
       "small": {
-        "artwork": "Use the standalone brand mark at 16 px.",
+        "artwork": "Use the pixel-aligned 56-unit rounded bv tile down to 16 px.",
         "source": "https://bestvm.cloud/modules/addons/brand_switcher/assets/bestvm.cloud/logo.png"
       },
       "variants": {
