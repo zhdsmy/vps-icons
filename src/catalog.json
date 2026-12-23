@@ -5350,10 +5350,11 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Extract the white Vm lettering from the blue header badge and rebuild the rounded tile."
+      "Rebuild the cobalt-blue rounded badge and white geometric Vm monogram as clean SVG against the official 130 x 40 header logo (cross-checked against the official app preview), using Nano Banana redraws as shape reference.",
+      "Preserve the intentional flush-right lowercase m edge cleanly across light, brightened dark-surface and watertight monochrome variants."
     ],
     "small": {
-      "artwork": "Use the standalone brand mark at 16 px.",
+      "artwork": "Use the rebuilt cobalt-blue Vm rounded badge at all sizes.",
       "source": "https://vmshell.com/assets/img/logo.png"
     }
   },
