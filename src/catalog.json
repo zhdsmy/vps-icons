@@ -6269,10 +6269,10 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Rebuild the blue rounded tile and fit its S, dot and OS counters with Potrace from the official icon. Back the color variants with white so the counters stay crisp on dark backgrounds while monochrome keeps transparent cutouts."
+      "Rebuild the 56-unit #0060FF rounded tile (measured 20.3% circular corner radius) and its transparent cutouts—three parallel 45-degree S segments with exact circular arcs, circular dot, and geometric rounded-rect OS—using evenodd so background surfaces show through as in the official 256 px icon; brighten blue to #3B8BFF on dark surfaces."
     ],
     "small": {
-      "artwork": "Omit the small OS lettering and keep the striped S and dot through 24 px.",
+      "artwork": "Omit the small OS lettering and center the enlarged striped S and dot cutouts inside the 56-unit tile through 24 px.",
       "source": "https://site.istoreos.com/favicon.ico"
     },
     "smallMax": 24
