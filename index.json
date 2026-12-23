@@ -9627,15 +9627,15 @@
       ],
       "website": "https://www.cogentco.com/en/",
       "brandColor": "#0172BB",
-      "source": "https://upload.wikimedia.org/wikipedia/commons/archive/b/b9/20220309142845%21Cogent_Communications_logo.svg",
-      "license": "Public domain (PD-textlogo, Wikimedia Commons); trademark rights reserved",
+      "source": "https://www.cogentco.com/files/images/c2020/cogentco_logo.png",
+      "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Use the archived Commons vectorization, matched against the carrier header. Preserve the blue filled o and neutral lowercase lettering."
+        "Reconstruct the lowercase cogent wordmark manually from the official carrier header bitmap using clean uniform-weight geometric stems, smooth curves without Inkscape trace kinks, an exact circular blue o, and the open gap between c and o."
       ],
       "small": {
-        "artwork": "Isolate the opening c and solid blue o at their original spacing.",
-        "source": "https://upload.wikimedia.org/wikipedia/commons/archive/b/b9/20220309142845%21Cogent_Communications_logo.svg",
+        "artwork": "Isolate the geometric c and exact circular blue o with their preserved gap at 16–32 px.",
+        "source": "https://www.cogentco.com/files/images/c2020/cogentco_logo.png",
         "maxSize": 32
       },
       "variants": {

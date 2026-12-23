@@ -444,7 +444,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/kddi.png) | KDDI | — | [`kddi`](svg/color/kddi.svg) | [✓](svg/color-dark/kddi.svg) | [≤32](svg/small/color/kddi.svg) | redrawn | [↗](https://www.kddi.com/extlib/common/img_new/cmn_logo01.png) |
 | ![](png/color/24/softbank.png) | SoftBank · 软银 | — | [`softbank`](svg/color/softbank.svg) | [✓](svg/color-dark/softbank.svg) | — | vector | [↗](https://www.softbank.jp/site/set/data/top/img/shared/2026/logo-sb-black.svg) |
 | ![](png/color/24/singtel.png) | Singtel · 新加坡电信 | — | [`singtel`](svg/color/singtel.svg) | [✓](svg/color-dark/singtel.svg) | [≤24](svg/small/color/singtel.svg) | vector | [↗](https://cdn1.singteldigital.com/content/dam/singtel/personal/products-services/mobile/phones/singtel-favicon.svg) |
-| ![](png/color/24/cogent.png) | Cogent Communications | — | [`cogent`](svg/color/cogent.svg) | [✓](svg/color-dark/cogent.svg) | [≤32](svg/small/color/cogent.svg) | redrawn | [↗](https://upload.wikimedia.org/wikipedia/commons/archive/b/b9/20220309142845%21Cogent_Communications_logo.svg) |
+| ![](png/color/24/cogent.png) | Cogent Communications | — | [`cogent`](svg/color/cogent.svg) | [✓](svg/color-dark/cogent.svg) | [≤32](svg/small/color/cogent.svg) | redrawn | [↗](https://www.cogentco.com/files/images/c2020/cogentco_logo.png) |
 | ![](png/color/24/hurricane-electric.png) | Hurricane Electric | — | [`hurricane-electric`](svg/color/hurricane-electric.svg) | [✓](svg/color-dark/hurricane-electric.svg) | [≤24](svg/small/color/hurricane-electric.svg) | vector | [↗](https://upload.wikimedia.org/wikipedia/commons/archive/4/4a/20241117212143%21Logo_of_Hurricane_Electric.svg) |
 | ![](png/color/24/lumen.png) | Lumen | — | [`lumen`](svg/color/lumen.svg) | [✓](svg/color-dark/lumen.svg) | [≤32](svg/small/color/lumen.svg) | vector | [↗](https://www.lumen.com/content/dam/lumen/logo/Lumen-logo-R.svg) |
 | ![](png/color/24/arelion.png) | Arelion | — | [`arelion`](svg/color/arelion.svg) | [✓](svg/color-dark/arelion.svg) | [≤32](svg/small/color/arelion.svg) | vector | [↗](https://www.arelion.com/ArelionLogo.svg) |
@@ -493,7 +493,7 @@ npm ci && npm run build && npm run check
 
 | 允许的 `license` 值 / Accepted license statement | 条目数 / Icons |
 |---|---:|
-| `Proprietary brand artwork; no open license identified` | 189 |
+| `Proprietary brand artwork; no open license identified` | 190 |
 | `Proprietary brand artwork; no open license identified; CC0-1.0 Simple Icons monochrome balloon, brand rights reserved` | 1 |
 | `Proprietary brand artwork; no open license identified; CC0-1.0 Simple Icons monochrome mark, brand rights reserved` | 2 |
 | `Proprietary brand artwork; no open license identified; Source Sans Pro outlines under SIL OFL-1.1` | 1 |
@@ -510,5 +510,5 @@ npm ci && npm run build && npm run check
 | `CC0-1.0 (auth-badges artwork via theSVG); official mascot and trademarks belong to Time4VPS` | 1 |
 | `Apache-2.0 (Scaleway Ultraviolet); brand rights reserved` | 1 |
 | `Apache-2.0 (Dashboard Icons collection); brand rights reserved` | 1 |
-| `Public domain (PD-textlogo, Wikimedia Commons); trademark rights reserved` | 3 |
+| `Public domain (PD-textlogo, Wikimedia Commons); trademark rights reserved` | 2 |
 | `Public domain (Wikimedia Commons, PD-textlogo); trademark rights reserved by KT.` | 1 |
