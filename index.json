@@ -7106,18 +7106,17 @@
         "ethernetservers"
       ],
       "website": "https://www.ethernetservers.com",
-      "brandColor": "#328FE4",
-      "source": "https://www.ethernetservers.com/templates/lagom2/assets/img/favicons/favicon-192.png",
+      "brandColor": "#358BD9",
+      "source": "https://www.ethernetservers.com/templates/lagom2/assets/img/logo/logo_big.944106186.png",
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Geometrically reconstruct the smooth perspective three-tier server E and indicator dashes from the official header lockup, removing raster staircase edges.",
-        "Header color reference: https://www.ethernetservers.com/templates/lagom2/assets/img/logo/logo_big.944106186.png",
-        "Omit the tiny indicator dashes and widen bar gaps at 16 and 24 px."
+        "Geometrically reconstruct the perspective three-tier server E and two slot-indicator dashes directly from the official header lockup (logo_big.944106186.png, #358BD9), preserving the sweeping quadratic top/bottom outer contour, exact bar tapers, and true LED dash placement beneath the top and middle bars.",
+        "Lift the blue to #62B2F7 for dark backgrounds and align the simplified dash-free 16 and 24 px small mark to the 16 px pixel grid."
       ],
       "small": {
-        "artwork": "Use the clean three-tier perspective server E with wider bar gaps and without sub-pixel dashes for 16 and 24 px.",
-        "source": "https://www.ethernetservers.com/templates/lagom2/assets/img/favicons/favicon-192.png",
+        "artwork": "Use a pixel-grid-aligned three-tier perspective server E with bolder bars, wider gaps, and no sub-pixel dashes for 16 and 24 px.",
+        "source": "https://www.ethernetservers.com/templates/lagom2/assets/img/logo/logo_big.944106186.png",
         "maxSize": 24
       },
       "variants": {
