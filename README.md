@@ -4,9 +4,9 @@
 
 Self-contained cloud, VPS, hosting, and generic infrastructure icons for monitoring dashboards, status pages, directories, and documentation. Load directly via jsDelivr CDN or self-host offline.
 
-当前共收录 **263** 个图标（`vector` 175 · `redrawn` 88；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**152** 个含小尺寸专版）。
+当前共收录 **263** 个图标（`vector` 176 · `redrawn` 87；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**152** 个含小尺寸专版）。
 
-Currently **263** icons (175 `vector`, 88 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **152** compact small masters).
+Currently **263** icons (176 `vector`, 87 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **152** compact small masters).
 
 [![全部图标预览（上：浅色背景，下：深色背景） / All icons on light and dark backgrounds](preview.png)](https://zhdsmy.github.io/vps-icons/preview.html)
 
@@ -360,7 +360,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/nipa-cloud.png) | NIPA Cloud | — | [`nipa-cloud`](svg/color/nipa-cloud.svg) | [✓](svg/color-dark/nipa-cloud.svg) | — | vector | [↗](https://nipa.cloud/_next/static/media/base-N-logo.ccc7391f.svg) |
 | ![](png/color/24/unisyscloud.png) | Unicloud · 紫光云 | — | [`unisyscloud`](svg/color/unisyscloud.svg) | [✓](svg/color-dark/unisyscloud.svg) | [≤24](svg/small/color/unisyscloud.svg) | redrawn | [↗](https://www.unicloud.com/upload/images/2024/7/1fd82770e622c26c.png) |
 | ![](png/color/24/e2e-networks.png) | E2E Networks | — | [`e2e-networks`](svg/color/e2e-networks.svg) | [✓](svg/color-dark/e2e-networks.svg) | [≤32](svg/small/color/e2e-networks.svg) | redrawn | [↗](https://www.e2enetworks.com/e2e-cloud-logo.png) |
-| ![](png/color/24/baishan.png) | BaishanCloud · 白山云 | — | [`baishan`](svg/color/baishan.svg) | [✓](svg/color-dark/baishan.svg) | — | redrawn | [↗](https://uc.portal.baishancloud.com/static/logo_baishan.png) |
+| ![](png/color/24/baishan.png) | BaishanCloud · 白山云 | — | [`baishan`](svg/color/baishan.svg) | [✓](svg/color-dark/baishan.svg) | — | vector | [↗](https://omo-oss-image.thefastimg.com/portal-saas/pg2025070710204881943/cms/image/dd558c60-5514-4fc2-b590-177dd2b6d8e7.svg) |
 | ![](png/color/24/21vianet.png) | VNET Group · 世纪互联 | — | [`21vianet`](svg/color/21vianet.svg) | [✓](svg/color-dark/21vianet.svg) | [≤32](svg/small/color/21vianet.svg) | redrawn | [↗](https://www.vnet.com/home/images/logo.png) |
 | ![](png/color/24/capitalonline.png) | Capitalonline · 首都在线 | — | [`capitalonline`](svg/color/capitalonline.svg) | — | [≤32](svg/small/color/capitalonline.svg) | vector | [↗](https://www.capitalonline.net/_astro/cds_logo.g_XkYT2b.svg) |
 | ![](png/color/24/netease-cloud.png) | NetEase Shufan · 网易数帆 | — | [`netease-cloud`](svg/color/netease-cloud.svg) | [✓](svg/color-dark/netease-cloud.svg) | — | redrawn | [↗](https://nos.netease.com/cloud-website-bucket/202602051555382d6deb18-efae-4b5d-bd00-a47e6d622a5e.png) |

@@ -4530,18 +4530,18 @@
       "baishan"
     ],
     "website": "https://www.baishan.com/",
-    "brandColor": "#106FB8",
-    "source": "https://uc.portal.baishancloud.com/static/logo_baishan.png",
+    "brandColor": "#076FB8",
+    "source": "https://omo-oss-image.thefastimg.com/portal-saas/pg2025070710204881943/cms/image/dd558c60-5514-4fc2-b590-177dd2b6d8e7.svg",
     "license": "Proprietary brand artwork; no open license identified",
-    "quality": "redrawn",
+    "quality": "vector",
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Reconstruct the two angular mountain forms in the official portal icon, cross-checked against the brand’s GitHub avatar."
+      "Extract the two official mountain-A polygons (#076FB8 and #E83928) directly from BaishanCloud's website header SVG (cross-checked against the 48 px portal icon and favicon), normalize to 56 units on the 64-unit canvas, and lift colors (#52AEF2, #FF7162) in color-dark."
     ],
     "small": {
       "artwork": "Use the isolated brand mark at sidebar sizes.",
-      "source": "https://uc.portal.baishancloud.com/static/logo_baishan.png"
+      "source": "https://omo-oss-image.thefastimg.com/portal-saas/pg2025070710204881943/cms/image/dd558c60-5514-4fc2-b590-177dd2b6d8e7.svg"
     }
   },
   {
