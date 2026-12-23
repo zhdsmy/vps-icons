@@ -7426,10 +7426,10 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Redraw the tower and red observation decks from the official icon, retaining the arch and crossbeams."
+        "Rebuild the symmetric red-and-white striped Tokyo Tower mark with smooth continuous concave curves, arched crossbeam, restored dark-crimson center pillar and observation decks as clean SVG against the official favicon, using Nano Banana redraws as shape reference."
       ],
       "small": {
-        "artwork": "Use the standalone brand mark at 16 px.",
+        "artwork": "Use the rebuilt symmetric Tokyo Tower mark at all sizes.",
         "source": "https://www.tokyonline.com/favicon.ico"
       },
       "variants": {
