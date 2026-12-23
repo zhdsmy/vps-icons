@@ -4,9 +4,9 @@
 
 Self-contained cloud, VPS, hosting, and generic infrastructure icons for monitoring dashboards, status pages, directories, and documentation. Load directly via jsDelivr CDN or self-host offline.
 
-当前共收录 **263** 个图标（`vector` 171 · `redrawn` 92；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**142** 个含小尺寸专版）。
+当前共收录 **263** 个图标（`vector` 172 · `redrawn` 91；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**142** 个含小尺寸专版）。
 
-Currently **263** icons (171 `vector`, 92 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **142** compact small masters).
+Currently **263** icons (172 `vector`, 91 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **142** compact small masters).
 
 [![全部图标预览（上：浅色背景，下：深色背景） / All icons on light and dark backgrounds](preview.png)](https://zhdsmy.github.io/vps-icons/preview.html)
 
@@ -399,7 +399,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/moecloud.png) | MoeCloud | — | [`moecloud`](svg/color/moecloud.svg) | [✓](svg/color-dark/moecloud.svg) | [≤32](svg/small/color/moecloud.svg) | redrawn | [↗](https://lite.moe/assets/img/logo.png) |
 | ![](png/color/24/zovps.png) | Ciyun Data · 慈云数据 | — | [`zovps`](svg/color/zovps.svg) | [✓](svg/color-dark/zovps.svg) | — | redrawn | [↗](https://www.ciyundata.com/favicon.ico) |
 | ![](png/color/24/666clouds.png) | 666Clouds · 六六云 | — | [`666clouds`](svg/color/666clouds.svg) | — | — | redrawn | [↗](https://www.666clouds.com/favicon.ico) |
-| ![](png/color/24/v5-server.png) | V5 Server | — | [`v5-server`](svg/color/v5-server.svg) | [✓](svg/color-dark/v5-server.svg) | — | redrawn | [↗](https://v5.net/favicon.ico) |
+| ![](png/color/24/v5-server.png) | V5 Server | — | [`v5-server`](svg/color/v5-server.svg) | [✓](svg/color-dark/v5-server.svg) | — | vector | [↗](https://v5.net/favicon.svg) |
 | ![](png/color/24/wap-ac.png) | wap.ac | — | [`wap-ac`](svg/color/wap-ac.svg) | [✓](svg/color-dark/wap-ac.svg) | [≤24](svg/small/color/wap-ac.svg) | redrawn | [↗](https://wap.ac/templates/wapac2/img/wap-ac-original.jpg) |
 | ![](png/color/24/highendnetwork.png) | HighEndNetwork | — | [`highendnetwork`](svg/color/highendnetwork.svg) | [✓](svg/color-dark/highendnetwork.svg) | [≤32](svg/small/color/highendnetwork.svg) | redrawn | [↗](https://t.me/highendnetwork) |
 | ![](png/color/24/wepc.png) | WePC | 车库云 | [`wepc`](svg/color/wepc.svg) | [✓](svg/color-dark/wepc.svg) | — | redrawn | [↗](https://wepc.au/assets/img/logo.png) |

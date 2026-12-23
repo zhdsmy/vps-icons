@@ -7788,16 +7788,17 @@
         "v5"
       ],
       "website": "https://v5.net",
-      "brandColor": "#0174F8",
-      "source": "https://v5.net/favicon.ico",
+      "brandColor": "#0A7CFF",
+      "source": "https://v5.net/favicon.svg",
       "license": "Proprietary brand artwork; no open license identified",
-      "quality": "redrawn",
+      "quality": "vector",
       "processing": [
-        "Rebuild the two angular V5 strokes and crown points from the official favicon, checked against the header lockup."
+        "Convert the official 48 x 48 V5 Server favicon SVG onto the 64 x 64 canvas as a centered 56 x 56 rounded badge, stripping XML comments and replacing the three round-capped strokes with closed pill paths.",
+        "Add a subtle blue edge highlight and lifted navy gradient on color-dark for visibility on dark surfaces, and punch out V, 5 and crown dashes in mono."
       ],
       "small": {
-        "artwork": "Use the standalone brand mark at 16 px.",
-        "source": "https://v5.net/favicon.ico"
+        "artwork": "Use the converted official V5 badge mark at all sizes.",
+        "source": "https://v5.net/favicon.svg"
       },
       "variants": {
         "svg": [
