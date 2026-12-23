@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
     <linearGradient id="jade" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1ECAD2"/>
-      <stop offset="0.55" stop-color="#009E98"/>
-      <stop offset="1" stop-color="#00736F"/>
+      <stop offset="0" stop-color="#0AA3AB"/>
+      <stop offset="0.55" stop-color="#008681"/>
+      <stop offset="1" stop-color="#006B67"/>
     </linearGradient>
   </defs>
   <path fill="url(#jade)" d="M8.8 15.2C22.6 10 41 8.3 55.1 10.3C58.1 10.74 59.7 12.8 59.84 16C60.24 26.9 58.96 39.3 56.1 49.6C55.2 52.7 53 54.3 49.6 54.6C35.8 55.7 19.2 53 7.7 47.6C5 46.34 3.9 44.4 4.04 41.6C4.3 34.5 4.5 26.9 4.6 20.3C4.68 17.6 6.1 16.2 8.8 15.2Z"/>

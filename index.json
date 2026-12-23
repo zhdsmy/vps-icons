@@ -7429,8 +7429,9 @@
         "Rebuild the symmetric red-and-white striped Tokyo Tower mark with smooth continuous concave curves, arched crossbeam, restored dark-crimson center pillar and observation decks as clean SVG against the official favicon, using Nano Banana redraws as shape reference."
       ],
       "small": {
-        "artwork": "Use the rebuilt symmetric Tokyo Tower mark at all sizes.",
-        "source": "https://www.tokyonline.com/favicon.ico"
+        "artwork": "Use a simplified Tokyo Tower with fewer, wider bands and a solid base at 16–24 px.",
+        "source": "https://www.tokyonline.com/favicon.ico",
+        "maxSize": 24
       },
       "variants": {
         "svg": [
