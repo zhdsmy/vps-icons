@@ -4566,19 +4566,19 @@
       "shouduzaixian"
     ],
     "website": "https://www.capitalonline.net/",
-    "brandColor": "#E84225",
-    "source": "https://www.capitalonline.net/templets/default/images/title-icon.ico",
+    "brandColor": "#F64020",
+    "source": "https://www.capitalonline.net/_astro/cds_logo.g_XkYT2b.svg",
     "license": "Proprietary brand artwork; no open license identified",
-    "quality": "redrawn",
+    "quality": "vector",
     "format": "svg",
     "hasDark": false,
     "processing": [
-      "Fit curves to the orange CDS lettering in the official favicon. Preserve the horizontal bands; use the striped C for sidebar exports.",
-      "Consolidate the compact striped C into four heavier bands with open horizontal gaps."
+      "Extract the left CDS monogram directly from the official site header vector (removing a zero-area stray subpath), fit into the 64 x 64 viewBox, and apply the brand orange-red (#F64020) from the official header.",
+      "Rebuild the compact striped C from the official C geometry (10-degree slant and corner arcs) consolidated into four bold separated bands through 32 px."
     ],
     "small": {
-      "artwork": "Use the striped C with four separated bands through 32 px.",
-      "source": "https://www.capitalonline.net/templets/default/images/title-icon.ico"
+      "artwork": "Use the official-geometry striped C consolidated into four bold separated bands through 32 px.",
+      "source": "https://www.capitalonline.net/_astro/cds_logo.g_XkYT2b.svg"
     },
     "smallMax": 32
   },
