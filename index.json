@@ -3718,10 +3718,10 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Normalize the red circle cloud badge to the 64-unit canvas, add a brightened color-dark variant (#FF3355), punch the cloud out of the circle in monochrome, and thicken the cloud cutout for 16 and 24 px."
+        "Redraw the crimson circular badge (#ED0032) and the continuous single-path white ribbon-cloud mark from the official 152x52 logo (cross-checked against the 97 px official GitHub organization avatar), fixing the left-arm hook, smooth central ribbon channel, and tapering bottom tail without self-intersections. Add a brightened color-dark variant (#FF3355), punch the full cloud silhouette out of the badge in monochrome, and provide a thickened cloud master through 24 px."
       ],
       "small": {
-        "artwork": "Use the thickened cloud cutout inside the Kingsoft Cloud circle badge at 16 and 24 px.",
+        "artwork": "Use a thickened single-path ribbon-cloud cutout inside the circle badge at 16 and 24 px.",
         "source": "https://resource.ksyun.com/project/cms/8b2b5c8f8a322a7b8c66bcc5f1f08302",
         "maxSize": 24
       },
