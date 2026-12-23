@@ -1174,11 +1174,11 @@
     "format": "svg",
     "hasDark": false,
     "processing": [
-      "Hand-draw the symmetrical Spartan helmet mark as clean SVG against the 218 x 66 official header logo and 16 x 16 full-mask favicon (https://spartanhost.org/images/favicon.png).",
-      "Keep white slanted eyes in color and punch them out via evenodd in monochrome."
+      "Hand-draw the symmetrical Spartan helmet mark as exact geometric SVG against the 218 x 66 official header logo (matching its low elliptical crown, straight vertical sides, and sharp slanted trapezoidal white eyes), extending the occluded lower body simply down to a clean rounded-bottom base consistent with the 16 x 16 official favicon (https://spartanhost.org/images/favicon.png).",
+      "Align the vertical sides and base to the 16/24/32 px pixel grid and punch out the angular eyes via evenodd in monochrome."
     ],
     "small": {
-      "artwork": "Use the primary Spartan helmet mark at 16 px.",
+      "artwork": "Use the pixel-grid-aligned primary Spartan helmet mark at all sizes.",
       "source": "https://spartanhost.org/images/logo.png"
     }
   },
