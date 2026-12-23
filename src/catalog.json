@@ -4040,18 +4040,19 @@
       "ram node"
     ],
     "website": "https://ramnode.com",
-    "brandColor": "#F79414",
-    "source": "https://ramnode.com/lovable-uploads/ramnode-favicon.jpeg",
+    "brandColor": "#F79012",
+    "source": "https://avatars.githubusercontent.com/u/10622353?v=4",
     "license": "Proprietary brand artwork; no open license identified",
     "quality": "redrawn",
     "format": "svg",
     "hasDark": false,
     "processing": [
-      "Fit the rounded badge to 50 units and deepen the amber-to-orange gradient for the white nodes. Cut the four nodes and central spark out of the monochrome badge."
+      "Reconstruct the rounded square badge (56 units) and 180-degree symmetric white perspective blocks and central cross from the 285 x 285 official GitHub organization avatar (lossless PNG), restoring the official bright amber-gold (#FAB702) to vivid orange-red (#F56C0E) diagonal gradient without darkening.",
+      "Cut the four blocks and central cross out of the rounded badge in mono."
     ],
     "small": {
-      "artwork": "Use the standalone brand mark at 16 px.",
-      "source": "https://ramnode.com/lovable-uploads/ramnode-favicon.jpeg"
+      "artwork": "Use the standalone rounded badge mark at sidebar sizes.",
+      "source": "https://avatars.githubusercontent.com/u/10622353?v=4"
     }
   },
   {
