@@ -1304,10 +1304,11 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Hand-draw the swirling B badge as clean SVG against the official header logo (logo-dark.png) and 32 x 32 favicon, using vivid lightened brand indigo (#9491FF) in color-dark and a simplified 16/24 px small variant without outer splash dots."
+        "Reconstruct the swirling B splash emblem from the 2720 x 2000 official logo (logo-dark.png) with smooth low-node cubic Beziers, preserving the continuous inward B spiral, three splash droplets, vertical blue-to-violet gradient (#296CF8 to #6619CE), and outer translucent crescent overlays (0.5 and 0.3 opacity); lift the gradient in color-dark.",
+        "Use the simplified solid swirling B body scaled up without outer splash droplets or translucent crescents at 16 and 24 px."
       ],
       "small": {
-        "artwork": "Use the simplified swirling B emblem without outer splash dots at 16 and 24 px.",
+        "artwork": "Use the simplified swirling B emblem without outer splash dots or translucent crescents at 16 and 24 px.",
         "source": "https://www.bagevm.com/templates/bagevm/assets/media/logos/logo-dark.png",
         "maxSize": 24
       },
