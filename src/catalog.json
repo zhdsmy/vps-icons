@@ -6515,10 +6515,10 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Isolate the red Chinese knot from the high-resolution embedded bitmap in the official header and fit its continuous curves with Potrace. Preserve the square inner apertures."
+      "Reconstruct the red Chinese knot geometrically from the high-resolution embedded official bitmap using exact four-way mirror symmetry, uniform-width 45-degree straight ribbons, tangent circular outer/inner loop arcs, and square-cut underpass gaps, omitting the accompanying wordmark."
     ],
     "small": {
-      "artwork": "Use the unlettered knot at all sizes.",
+      "artwork": "Use the geometric knot mark at all sizes.",
       "source": "https://www.chinaunicom.com.hk/en/images/home2024/logo_menu.svg"
     }
   },
