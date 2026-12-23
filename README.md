@@ -4,9 +4,9 @@
 
 Self-contained cloud, VPS, hosting, and generic infrastructure icons for monitoring dashboards, status pages, directories, and documentation. Load directly via jsDelivr CDN or self-host offline.
 
-当前共收录 **263** 个图标（`vector` 178 · `redrawn` 85；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**152** 个含小尺寸专版）。
+当前共收录 **263** 个图标（`vector` 179 · `redrawn` 84；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**152** 个含小尺寸专版）。
 
-Currently **263** icons (178 `vector`, 85 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **152** compact small masters).
+Currently **263** icons (179 `vector`, 84 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **152** compact small masters).
 
 [![全部图标预览（上：浅色背景，下：深色背景） / All icons on light and dark backgrounds](preview.png)](https://zhdsmy.github.io/vps-icons/preview.html)
 
@@ -395,7 +395,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/vmshell.png) | VmShell | — | [`vmshell`](svg/color/vmshell.svg) | [✓](svg/color-dark/vmshell.svg) | — | redrawn | [↗](https://vmshell.com/assets/img/logo.png) |
 | ![](png/color/24/zorocloud.png) | ZoroCloud · 索隆云 | — | [`zorocloud`](svg/color/zorocloud.svg) | [✓](svg/color-dark/zorocloud.svg) | [≤32](svg/small/color/zorocloud.svg) | redrawn | [↗](https://my.zorocloud.com/templates/lagom2/assets/img/logo/logo_big.156287152.png) |
 | ![](png/color/24/fiberstate.png) | FiberState | FS | [`fiberstate`](svg/color/fiberstate.svg) | [✓](svg/color-dark/fiberstate.svg) | [≤32](svg/small/color/fiberstate.svg) | redrawn | [↗](https://peeringdb-media-prod.s3.amazonaws.com/media/logos_user_supplied/network-34232-47c49d29.png) |
-| ![](png/color/24/digitalvirt.png) | DigitalVirt | — | [`digitalvirt`](svg/color/digitalvirt.svg) | [✓](svg/color-dark/digitalvirt.svg) | — | redrawn | [↗](https://digitalvirt.com/templates/BlueWhite/img/logo.png) |
+| ![](png/color/24/digitalvirt.png) | DigitalVirt | — | [`digitalvirt`](svg/color/digitalvirt.svg) | [✓](svg/color-dark/digitalvirt.svg) | — | vector | [↗](https://digitalvirt.com/static/img/logo-dark.svg) |
 | ![](png/color/24/moecloud.png) | MoeCloud | — | [`moecloud`](svg/color/moecloud.svg) | [✓](svg/color-dark/moecloud.svg) | [≤32](svg/small/color/moecloud.svg) | redrawn | [↗](https://lite.moe/assets/img/logo.png) |
 | ![](png/color/24/zovps.png) | Ciyun Data · 慈云数据 | — | [`zovps`](svg/color/zovps.svg) | [✓](svg/color-dark/zovps.svg) | — | redrawn | [↗](https://www.ciyundata.com/favicon.ico) |
 | ![](png/color/24/666clouds.png) | 666Clouds · 六六云 | — | [`666clouds`](svg/color/666clouds.svg) | — | [≤24](svg/small/color/666clouds.svg) | redrawn | [↗](https://666clouds.com/logo.png) |

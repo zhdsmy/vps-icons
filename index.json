@@ -7672,15 +7672,16 @@
       ],
       "website": "https://digitalvirt.com",
       "brandColor": "#008EEB",
-      "source": "https://digitalvirt.com/templates/BlueWhite/img/logo.png",
+      "source": "https://digitalvirt.com/static/img/logo-dark.svg",
       "license": "Proprietary brand artwork; no open license identified",
-      "quality": "redrawn",
+      "quality": "vector",
       "processing": [
-        "Isolate the cloud above the DigitalVirt wordmark and redraw its two sweeping color bands over the cyan-blue gradient. Lift the deep blue stop for dark backgrounds."
+        "Extract the three-layer gradient cloud mark directly from the official site vector header (logo-dark.svg), scaling onto a centered 56 u wide 64 x 64 canvas and aligning the shared outer contour of the two overlay waves to eliminate Sketch export micro-seams.",
+        "Lift the deep royal-blue gradient stops in color-dark for visibility on dark surfaces and use the outer cloud silhouette in mono."
       ],
       "small": {
-        "artwork": "Use the standalone brand mark at 16 px.",
-        "source": "https://digitalvirt.com/templates/BlueWhite/img/logo.png"
+        "artwork": "Use the converted official vector cloud mark at all sizes.",
+        "source": "https://digitalvirt.com/static/img/logo-dark.svg"
       },
       "variants": {
         "svg": [
