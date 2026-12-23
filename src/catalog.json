@@ -5501,18 +5501,20 @@
     ],
     "website": "https://www.666clouds.com",
     "brandColor": "#D52E24",
-    "source": "https://www.666clouds.com/favicon.ico",
+    "source": "https://666clouds.com/logo.png",
     "license": "Proprietary brand artwork; no open license identified",
     "quality": "redrawn",
     "format": "svg",
     "hasDark": false,
     "processing": [
-      "Redraw the rocket, portholes, exhaust and blue sky from the official portal icon, omitting tiny stars. Separate sky and rocket in mono."
+      "Rebuild the slender two-tone red rocket with three round portholes, swept side fins, pointed flame nozzle, five white exhaust streaks, stars and scalloped cloud-rimmed blue sky as clean SVG against the official 537 x 251 site logo, using Nano Banana redraws as shape reference.",
+      "Carve a clean separation halo around the rocket in monochrome and provide a bolder simplified small variant through 24 px."
     ],
     "small": {
-      "artwork": "Use the standalone brand mark at 16 px.",
-      "source": "https://www.666clouds.com/favicon.ico"
-    }
+      "artwork": "Use a bolder two-tone rocket with simplified portholes, dual exhaust beams and clean cloud-rimmed blue sky at 16–24 px.",
+      "source": "https://666clouds.com/logo.png"
+    },
+    "smallMax": 24
   },
   {
     "slug": "v5-server",
