@@ -8575,10 +8575,10 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Rebuild the six gradient facets of the official ZSpace NAS emblem above its Chinese wordmark. Leave fold separations on the one-color mark."
+        "Rebuild the six folded facets of the official 1024x1024 ZSpace NAS emblem on an exact 30-degree isometric 180-degree symmetric lattice with tucked interior fold seams, sampled directional blue gradients per facet, and uniform fold separations in monochrome."
       ],
       "small": {
-        "artwork": "Use the isolated emblem at sidebar sizes.",
+        "artwork": "Use the isolated six-facet emblem at all sizes.",
         "source": "https://img.zconnect.cn/home/pc_zs_logo.png"
       },
       "variants": {
