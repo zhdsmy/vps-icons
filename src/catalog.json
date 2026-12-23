@@ -3368,11 +3368,11 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Reconstruct both interlocking green angular bands against the provider-linked GitHub avatar and remove the white field.",
-      "Add a brightened color-dark variant and open the inner band gap through 24 px for small-size legibility."
+      "Reconstruct both interlocking green bands with exact 45-degree geometry, 180-degree rotational symmetry, and uniform 1:5 gap-to-ribbon proportion cross-checked against the official GitHub avatar and 2481x763 website header, preserving the avatar colors.",
+      "Add brightened #26C973/#5CE89A fills in color-dark and widen the uniform 45-degree inner gap (0.34 ratio) through 24 px for small-size legibility."
     ],
     "small": {
-      "artwork": "Widen the gap between the two interlocking bands at 16 and 24 px.",
+      "artwork": "Widen the uniform 45-degree gap between the two interlocking bands at 16 and 24 px.",
       "source": "https://avatars.githubusercontent.com/u/2410618?v=4&s=512"
     },
     "smallMax": 24
