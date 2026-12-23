@@ -2769,10 +2769,10 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Deepen the mint-to-blue gradient (#008A64 to #0064B5) for crisp white-background legibility, keep the bright neon gradient in color-dark, and strengthen the stroke-reinforced 16/24 px small variant."
+      "Redrawn with exact uniform round-capped circular arcs and 45-degree lightning geometry matched to the official company logo and cross-checked with the header/footer lockups: seamlessly joined left cloud lobe into the top dome, clean non-colliding Z lightning bolt continuous with the right lobe, vivid mint-green-to-azure gradient slightly deepened on light (#06C06A to #0072E8) and neon on dark (#28F29C to #0AA2FF), plus an analytically thickened 16/24 px small variant."
     ],
     "small": {
-      "artwork": "Use the stroke-reinforced HNCloud cloud-line mark at 16 and 24 px.",
+      "artwork": "Use an analytically thickened round-capped HNCloud mark with opened inner gaps at 16 and 24 px.",
       "source": "https://www.hncloud.com/static/images/home/company-logo.jpg"
     },
     "smallMax": 24
