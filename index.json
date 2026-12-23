@@ -7523,11 +7523,12 @@
       "license": "Proprietary brand artwork; no open license identified; Lexend glyph outlines under SIL OFL-1.1",
       "quality": "redrawn",
       "processing": [
-        "Outline the two-tone text of the homepage header in its declared Lexend face. Enlarge RFC at small sizes.",
-        "Official webfont: https://rfchost.com/_next/static/media/793968fa3513f5d6-s.p.woff2"
+        "Outline the two-tone homepage header wordmark in its declared Lexend Regular webfont with exact website colors (#000000 for RFC, #00BC83 for Host; #FFFFFF and #26E2A8 on dark backgrounds), verified kerning, and 58-unit optical width.",
+        "Official webfont: https://rfchost.com/_next/static/media/793968fa3513f5d6-s.p.woff2",
+        "Replace the vertically stretched stroked RFC small mark with clean geometric uniform-stroke-weight (5.2u) sharp-cornered RFC letterforms in high-contrast emerald (#007D58 / #2BE5AD) through 32 px."
       ],
       "small": {
-        "artwork": "Use the first three letters of RFCHost through 32 px.",
+        "artwork": "Use bold uniform-stroke-weight geometric RFC letterforms in high-contrast emerald through 32 px.",
         "source": "https://rfchost.com/",
         "maxSize": 32
       },
