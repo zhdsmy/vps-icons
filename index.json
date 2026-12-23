@@ -5890,17 +5890,16 @@
       ],
       "website": "https://www.nocix.net",
       "brandColor": "#002C8A",
-      "source": "https://www.nocix.net/favicon.ico",
+      "source": "https://www.nocix.net/img/nocixLogo.png",
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Redraw the opposing blue chevrons and slotted chassis from the official NOCIX favicon, also verified against the larger cached favicon. Use a lighter navy on dark surfaces.",
-        "Darken the two outer cyan facets on white to preserve the split diagonal silhouette.",
-        "Open the horizontal separation and chassis drive slot in the compact master for 16 and 24 px."
+        "Redraw the opposing royal-navy (#002C8A) and bright sky-cyan (#2FBDEC) trapezoids and slotted center bar on an exact 6:7 lattice from the official website header logo (cross-checked against the 192x192 Android icon).",
+        "Lift the dark-mode navy to #3B78FF and cyan to #45D1FF on #111827, fuse touching pairs in monochrome, and align the compact master to the 16 px pixel grid with 4-unit gaps and a 4-unit tall chassis slot through 24 px."
       ],
       "small": {
-        "artwork": "Widen the horizontal gaps and enlarge the chassis drive slot for 16 and 24 px.",
-        "source": "https://www.nocix.net/favicon.ico",
+        "artwork": "Use a 16 px pixel-aligned silhouette with 4-unit horizontal gaps and a crisp 8x4-unit chassis slot at 16 and 24 px.",
+        "source": "https://www.nocix.net/img/nocixLogo.png",
         "maxSize": 24
       },
       "variants": {

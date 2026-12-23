@@ -1,1 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g transform="matrix(0.3111111 0 0 0.3111111 4.000000 4.000000)"><path fill="#5C8FF8" d="M12 0H46L90 56H12Z"/><path fill="#50D4FA" d="M134 0H168V56H90Z"/><path fill="#5C8FF8" fill-rule="evenodd" d="M12 72H168V108H12Z M26 83V97H58V83Z"/><path fill="#50D4FA" d="M12 124H90L46 180H12Z"/><path fill="#5C8FF8" d="M90 124H168V180H134Z"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <path fill="#3B78FF" fill-rule="evenodd" d="M8 4H17.2L32 20H8ZM8 24H56V40H8ZM12 28V32H20V28ZM56 60H46.8L32 44H56Z"/>
+  <path fill="#45D1FF" d="M56 4H46.8L32 20H56ZM8 60H17.2L32 44H8Z"/>
+</svg>
