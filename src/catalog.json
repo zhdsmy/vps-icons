@@ -6643,7 +6643,7 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Reconstruct the geometric red HGC wordmark (split-stem H and mid-notched G and C) from the official HGC International horizontal logo, lifting red to #FF4D47 on dark surfaces.",
+      "Reconstruct the red geometric HGC wordmark from the official HGC International logo cross-checked against the 1200x630 OG artwork: exact circular G and C rings with optical overshoot over H, matched stroke weight, tangent letter spacing, flush vertical outer edge on G's crossbar, and aligned horizontal mid-band cuts; lift red to #FF4D47 on dark surfaces.",
       "Use HGC’s official native vector split-H emblem (https://www.hgcbroadband.com/uploads/icons/hgc.svg) for 16 and 24 px."
     ],
     "small": {
