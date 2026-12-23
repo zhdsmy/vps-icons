@@ -6484,10 +6484,10 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Isolate the orbital emblem from the 2500 by 686 bitmap embedded in the China Telecom Global header. Fit its outer contour and central aperture with Potrace."
+      "Rebuild the interlocking orbital emblem from the 2500x686 official bitmap embedded in the China Telecom Global header (cross-checked against dewiki China_Telecom_logo.svg) with five exact fitted SVG elliptical arcs and angled cuts, eliminating Potrace wobble and degenerate cubic kinks."
     ],
     "small": {
-      "artwork": "Retain the unlettered orbital emblem at every size.",
+      "artwork": "Retain the geometric orbital emblem at every size.",
       "source": "https://www.chinatelecomglobal.com/img/logo.svg"
     }
   },
