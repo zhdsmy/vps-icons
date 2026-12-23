@@ -6360,10 +6360,11 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Reconstruct the blue lettering and red dot from the HiNet mail header. Retain the pale tilted oval and its square highlights in color."
+      "Hand-construct the wide geometric HiNet lettering (H, i, N, e, t without font outlines), circular red dot (#E60012), and tilted sky-blue oval (#9ED8F6) with crisp square pixel cutouts from the official 96 x 60 HiNet mail header; invert to pale ink (#EFF9FF) over a muted blue oval (#246799) in color-dark.",
+      "Use the bold opening Hi monogram and red dot over a simplified tilted oval through 32 px."
     ],
     "small": {
-      "artwork": "Use the opening Hi and its red dot over a simplified tilted oval through 32 px.",
+      "artwork": "Use the bold opening Hi monogram and red dot over a simplified tilted oval through 32 px.",
       "source": "https://webmail.hinet.net/images/hinet.png"
     },
     "smallMax": 32
