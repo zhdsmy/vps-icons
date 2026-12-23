@@ -1304,10 +1304,11 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Hand-draw the swirling B badge as clean SVG against the official header logo (logo-dark.png) and 32 x 32 favicon, using vivid lightened brand indigo (#9491FF) in color-dark and a simplified 16/24 px small variant without outer splash dots."
+        "Reconstruct the swirling B splash emblem from the 2720 x 2000 official logo (logo-dark.png) with smooth low-node cubic Beziers, preserving the continuous inward B spiral, three splash droplets, vertical blue-to-violet gradient (#296CF8 to #6619CE), and outer translucent crescent overlays (0.5 and 0.3 opacity); lift the gradient in color-dark.",
+        "Use the simplified solid swirling B body scaled up without outer splash droplets or translucent crescents at 16 and 24 px."
       ],
       "small": {
-        "artwork": "Use the simplified swirling B emblem without outer splash dots at 16 and 24 px.",
+        "artwork": "Use the simplified swirling B emblem without outer splash dots or translucent crescents at 16 and 24 px.",
         "source": "https://www.bagevm.com/templates/bagevm/assets/media/logos/logo-dark.png",
         "maxSize": 24
       },
@@ -4928,10 +4929,11 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Normalize the redrawn S-arrow mark for 32+ px, keep lightened blue in color-dark, and simplify to a bold anti-moire 2-band S-arrow at 16 and 24 px."
+        "Reconstruct the three-stripe folded S-arrow from the official 180 x 180 mark using exact 45-degree parallel bands, smooth circular outer bends, and the official two-tone color placement (bright #0674FF foreground S and deep #033CA9 tucked-under arrow and left-tail bars), with lifted blues in color-dark.",
+        "Provide a simplified bold two-band S-arrow with matching two-tone color placement through 24 px."
       ],
       "small": {
-        "artwork": "Use the simplified bold Servarica S-arrow at 16 and 24 px.",
+        "artwork": "Use the simplified bold two-band ServaRICA S-arrow with official two-tone placement through 24 px.",
         "source": "https://servarica.com/logo-icon.png",
         "maxSize": 24
       },
@@ -5692,16 +5694,18 @@
         "ram node"
       ],
       "website": "https://ramnode.com",
-      "brandColor": "#F79414",
-      "source": "https://ramnode.com/lovable-uploads/ramnode-favicon.jpeg",
+      "brandColor": "#F79012",
+      "source": "https://avatars.githubusercontent.com/u/10622353?v=4",
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Fit the rounded badge to 50 units and deepen the amber-to-orange gradient for the white nodes. Cut the four nodes and central spark out of the monochrome badge."
+        "Reconstruct the rounded square badge (56 units) and 180-degree symmetric white perspective blocks and central cross from the 285 x 285 official GitHub organization avatar (lossless PNG), restoring the official bright amber-gold (#FAB702) to vivid orange-red (#F56C0E) diagonal gradient without darkening.",
+        "Cut the four blocks and central cross out of the rounded badge in mono."
       ],
       "small": {
-        "artwork": "Use the standalone brand mark at 16 px.",
-        "source": "https://ramnode.com/lovable-uploads/ramnode-favicon.jpeg"
+        "artwork": "Use a pixel-aligned badge with four upright blocks and a separated central cross at 16–24 px.",
+        "source": "https://avatars.githubusercontent.com/u/10622353?v=4",
+        "maxSize": 24
       },
       "variants": {
         "svg": [
@@ -6433,17 +6437,17 @@
         "shouduzaixian"
       ],
       "website": "https://www.capitalonline.net/",
-      "brandColor": "#E84225",
-      "source": "https://www.capitalonline.net/templets/default/images/title-icon.ico",
+      "brandColor": "#F64020",
+      "source": "https://www.capitalonline.net/_astro/cds_logo.g_XkYT2b.svg",
       "license": "Proprietary brand artwork; no open license identified",
-      "quality": "redrawn",
+      "quality": "vector",
       "processing": [
-        "Fit curves to the orange CDS lettering in the official favicon. Preserve the horizontal bands; use the striped C for sidebar exports.",
-        "Consolidate the compact striped C into four heavier bands with open horizontal gaps."
+        "Extract the left CDS monogram directly from the official site header vector (removing a zero-area stray subpath), fit into the 64 x 64 viewBox, and apply the brand orange-red (#F64020) from the official header.",
+        "Rebuild the compact striped C from the official C geometry (10-degree slant and corner arcs) consolidated into four bold separated bands through 32 px."
       ],
       "small": {
-        "artwork": "Use the striped C with four separated bands through 32 px.",
-        "source": "https://www.capitalonline.net/templets/default/images/title-icon.ico",
+        "artwork": "Use the official-geometry striped C consolidated into four bold separated bands through 32 px.",
+        "source": "https://www.capitalonline.net/_astro/cds_logo.g_XkYT2b.svg",
         "maxSize": 32
       },
       "variants": {
@@ -6732,17 +6736,17 @@
       ],
       "website": "https://www.biznetgio.com/",
       "brandColor": "#158B38",
-      "source": "https://web-cms.biznetgio.com/uploads/Biznet_GIO_Logo_1_header_78e8b0eceb.webp",
+      "source": "https://portal.biznetgio.com/images/logo-biznetgio.svg",
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Redraw the isolated green B ribbon from the official Biznet GioCloud header and use a directional gradient for the folded surface.",
-        "Lift the green stops for dark backgrounds.",
-        "Deepen the lightest lime stops on white to keep the thin ribbon sweep continuous."
+        "Redraw the isolated 3D folded green B ribbon from the high-resolution embedded 1865 x 834 PNG inside the official Biznet GIO portal SVG, modeling all four folded ribbon faces and three smooth fold creases with directional emerald-to-lime gradients.",
+        "Lift the emerald and lime stops in color-dark for #111827 backgrounds."
       ],
       "small": {
-        "artwork": "Use the isolated brand mark at sidebar sizes.",
-        "source": "https://web-cms.biznetgio.com/uploads/Biznet_GIO_Logo_1_header_78e8b0eceb.webp"
+        "artwork": "Use an optically thickened 4-face folded B ribbon with deepened light-mode lime stops at 16, 24, and 32 px.",
+        "source": "https://portal.biznetgio.com/images/logo-biznetgio.svg",
+        "maxSize": 32
       },
       "variants": {
         "svg": [
@@ -6991,10 +6995,10 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Rebuild the stacked angular ribbons of the domain favicon with their two orange inks."
+        "Reconstruct the isometric hexagonal stack from the official favicon (logo3.png) with exact 30-degree geometry, 180-degree symmetry, smooth circular-arc corner fillets, and the original two-tone orange inks (#FF8000 and #FF5500)."
       ],
       "small": {
-        "artwork": "Use the standalone brand mark at 16 px.",
+        "artwork": "Use the standalone isometric brand mark at sidebar sizes.",
         "source": "https://cn.raksmart.com/static/images/logo3.png"
       },
       "variants": {
@@ -7020,15 +7024,15 @@
       ],
       "website": "https://orangevps.com",
       "brandColor": "#FC5000",
-      "source": "https://orangevps.com/wp-content/uploads/2026/06/cropped-IMG_3369-180x180.png",
+      "source": "https://orangevps.com/wp-content/uploads/2026/06/cropped-IMG_3369.png",
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Trace the three diagonal strokes and detached dot from the official touch icon."
+        "Reconstruct the three parallel 45-degree capsules and detached circular dot from the 512 x 512 official mark using exact uniform stroke width, symmetric spacing, and true semicircular arcs in brand orange (#FC5000)."
       ],
       "small": {
-        "artwork": "Use the standalone brand mark at 16 px.",
-        "source": "https://orangevps.com/wp-content/uploads/2026/06/cropped-IMG_3369-180x180.png"
+        "artwork": "Use the standalone geometric brand mark at sidebar sizes.",
+        "source": "https://orangevps.com/wp-content/uploads/2026/06/cropped-IMG_3369.png"
       },
       "variants": {
         "svg": [
@@ -7316,11 +7320,13 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Trace the hexagonal cloud emblem from the official ByteVirt channel avatar (checked against https://bytevirt.com/assets/img/logo.png), keeping the inner cloud cutout open across all sizes."
+        "Reconstruct the concentric 6-fold symmetric rounded hexagons and 4-arc cloud outline cutout from the official ByteVirt channel avatar (checked against https://bytevirt.com/assets/img/logo.png), keeping lightened blue (#91A1FF) in color-dark.",
+        "Provide a bolder ring and wider open cloud cutout through 32 px so the outline stays crisp at small sizes."
       ],
       "small": {
-        "artwork": "Use the standalone hexagonal cloud emblem with open cloud and channel cutouts at sidebar sizes.",
-        "source": "https://t.me/bytevirt"
+        "artwork": "Use the bold symmetric hexagonal cloud emblem with a thicker outer ring and wider cloud cutout through 32 px.",
+        "source": "https://t.me/bytevirt",
+        "maxSize": 32
       },
       "variants": {
         "svg": [
@@ -7463,10 +7469,11 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Trace the continuous YT cloud mark. Preserve the cyan-to-blue sweep of the original."
+        "Reconstruct the three-part YT cloud mark from the 512 x 512 official logo using exact concentric circular arcs for the left, top, and right cloud lobes and a diagonal bottom-left cyan (#00B4D8) to top-right royal-blue (#1A499C) gradient, with lifted cyan-blue stops in color-dark.",
+        "Thicken and slightly heighten the YT cloud mark through 24 px for crisp sidebar legibility."
       ],
       "small": {
-        "artwork": "Thicken and slightly heighten the YT cloud mark through 24 px.",
+        "artwork": "Use the thickened, slightly heightened YT cloud mark through 24 px.",
         "source": "https://yt.net/logo.png",
         "maxSize": 24
       },
@@ -7727,10 +7734,10 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Separate the blue cloud sweep and purple rising arrow of the official favicon. Rebuild each gradient and preserve the negative space."
+        "Reconstruct the multi-layered blue cloud, fading silver-gray to lavender underside sweep, and three-fold rising purple arrow from the 1192 x 924 official mark using smooth low-node cubic Beziers; lift the cloud blues, silver-lavender ribbon, and violet folds in color-dark."
       ],
       "small": {
-        "artwork": "Use the standalone brand mark at 16 px.",
+        "artwork": "Use the standalone multi-layered cloud-and-arrow mark at sidebar sizes.",
         "source": "https://www.ciyundata.com/favicon.ico"
       },
       "variants": {
@@ -8947,10 +8954,11 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Reconstruct the blue lettering and red dot from the HiNet mail header. Retain the pale tilted oval and its square highlights in color."
+        "Hand-construct the wide geometric HiNet lettering (H, i, N, e, t without font outlines), circular red dot (#E60012), and tilted sky-blue oval (#9ED8F6) with crisp square pixel cutouts from the official 96 x 60 HiNet mail header; invert to pale ink (#EFF9FF) over a muted blue oval (#246799) in color-dark.",
+        "Use the bold opening Hi monogram and red dot over a simplified tilted oval through 32 px."
       ],
       "small": {
-        "artwork": "Use the opening Hi and its red dot over a simplified tilted oval through 32 px.",
+        "artwork": "Use the bold opening Hi monogram and red dot over a simplified tilted oval through 32 px.",
         "source": "https://webmail.hinet.net/images/hinet.png",
         "maxSize": 32
       },

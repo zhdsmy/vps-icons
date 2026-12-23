@@ -4,9 +4,9 @@
 
 Self-contained cloud, VPS, hosting, and generic infrastructure icons for monitoring dashboards, status pages, directories, and documentation. Load directly via jsDelivr CDN or self-host offline.
 
-当前共收录 **263** 个图标（`vector` 172 · `redrawn` 91；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**145** 个含小尺寸专版）。
+当前共收录 **263** 个图标（`vector` 173 · `redrawn` 90；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**148** 个含小尺寸专版）。
 
-Currently **263** icons (172 `vector`, 91 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **145** compact small masters).
+Currently **263** icons (173 `vector`, 90 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **148** compact small masters).
 
 [![全部图标预览（上：浅色背景，下：深色背景） / All icons on light and dark backgrounds](preview.png)](https://zhdsmy.github.io/vps-icons/preview.html)
 
@@ -342,7 +342,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/advin-servers.png) | Advin Servers | — | [`advin-servers`](svg/color/advin-servers.svg) | [✓](svg/color-dark/advin-servers.svg) | — | vector | [↗](https://advinservers.com/eagle_white.svg) |
 | ![](png/color/24/lunanode.png) | LunaNode | — | [`lunanode`](svg/color/lunanode.svg) | [✓](svg/color-dark/lunanode.svg) | — | vector | [↗](https://raw.githubusercontent.com/glincker/thesvg/8980fb3d96d7e20a5ada9b85db56110d529d3c55/public/icons/lunanode-badge/default.svg) |
 | ![](png/color/24/dedibox.png) | Dedibox | — | [`dedibox`](svg/color/dedibox.svg) | [✓](svg/color-dark/dedibox.svg) | [≤32](svg/small/color/dedibox.svg) | vector | [↗](https://raw.githubusercontent.com/scaleway/ultraviolet/4d3aa101bfbc358782b8353650ccd06fd8df40df/packages/icons/src/components/ProductIcon/assets/primary/dedibox.svg) |
-| ![](png/color/24/ramnode.png) | RamNode | — | [`ramnode`](svg/color/ramnode.svg) | — | — | redrawn | [↗](https://ramnode.com/lovable-uploads/ramnode-favicon.jpeg) |
+| ![](png/color/24/ramnode.png) | RamNode | — | [`ramnode`](svg/color/ramnode.svg) | — | [≤24](svg/small/color/ramnode.svg) | redrawn | [↗](https://avatars.githubusercontent.com/u/10622353?v=4) |
 | ![](png/color/24/hostodo.png) | Hostodo | — | [`hostodo`](svg/color/hostodo.svg) | [✓](svg/color-dark/hostodo.svg) | [≤32](svg/small/color/hostodo.svg) | redrawn | [↗](https://hostodo.com/img/favicon.png) |
 | ![](png/color/24/hosteons.png) | HostEONS | — | [`hosteons`](svg/color/hosteons.svg) | [✓](svg/color-dark/hosteons.svg) | — | redrawn | [↗](https://www.google.com/s2/favicons?domain=hosteons.com&sz=256) |
 | ![](png/color/24/letbox.png) | LetBox | — | [`letbox`](svg/color/letbox.svg) | — | [≤32](svg/small/color/letbox.svg) | redrawn | [↗](https://my.letbox.com/assets/img/logo.png) |
@@ -362,7 +362,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/e2e-networks.png) | E2E Networks | — | [`e2e-networks`](svg/color/e2e-networks.svg) | [✓](svg/color-dark/e2e-networks.svg) | [≤32](svg/small/color/e2e-networks.svg) | redrawn | [↗](https://www.e2enetworks.com/e2e-cloud-logo.png) |
 | ![](png/color/24/baishan.png) | BaishanCloud · 白山云 | — | [`baishan`](svg/color/baishan.svg) | [✓](svg/color-dark/baishan.svg) | — | redrawn | [↗](https://uc.portal.baishancloud.com/static/logo_baishan.png) |
 | ![](png/color/24/21vianet.png) | VNET Group · 世纪互联 | — | [`21vianet`](svg/color/21vianet.svg) | [✓](svg/color-dark/21vianet.svg) | [≤32](svg/small/color/21vianet.svg) | redrawn | [↗](https://www.vnet.com/home/images/logo.png) |
-| ![](png/color/24/capitalonline.png) | Capitalonline · 首都在线 | — | [`capitalonline`](svg/color/capitalonline.svg) | — | [≤32](svg/small/color/capitalonline.svg) | redrawn | [↗](https://www.capitalonline.net/templets/default/images/title-icon.ico) |
+| ![](png/color/24/capitalonline.png) | Capitalonline · 首都在线 | — | [`capitalonline`](svg/color/capitalonline.svg) | — | [≤32](svg/small/color/capitalonline.svg) | vector | [↗](https://www.capitalonline.net/_astro/cds_logo.g_XkYT2b.svg) |
 | ![](png/color/24/netease-cloud.png) | NetEase Shufan · 网易数帆 | — | [`netease-cloud`](svg/color/netease-cloud.svg) | [✓](svg/color-dark/netease-cloud.svg) | — | redrawn | [↗](https://nos.netease.com/cloud-website-bucket/202602051555382d6deb18-efae-4b5d-bd00-a47e6d622a5e.png) |
 | ![](png/color/24/zzidc.png) | ZZIDC · 景安网络 | — | [`zzidc`](svg/color/zzidc.svg) | [✓](svg/color-dark/zzidc.svg) | [≤32](svg/small/color/zzidc.svg) | redrawn | [↗](https://libs.zzidc.com/zzidccom/images/common/logo.png) |
 | ![](png/color/24/xinnet.png) | Xinnet · 新网 | — | [`xinnet`](svg/color/xinnet.svg) | [✓](svg/color-dark/xinnet.svg) | — | redrawn | [↗](https://imgi.xinnet.com/static/xinnet/images/newIndex/logo.1a7a2e6.png) |
@@ -370,7 +370,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/iij.png) | Internet Initiative Japan | — | [`iij`](svg/color/iij.svg) | [✓](svg/color-dark/iij.svg) | [≤24](svg/small/color/iij.svg) | redrawn | [↗](https://www.iij.ad.jp/favicon.ico) |
 | ![](png/color/24/hicloud.png) | Chunghwa Telecom hicloud · 中华电信 hicloud | — | [`hicloud`](svg/color/hicloud.svg) | [✓](svg/color-dark/hicloud.svg) | [≤32](svg/small/color/hicloud.svg) | vector | [↗](https://www.cht.com.tw/home/eshop/-/media/web/images/logo/cht_logo.svg) |
 | ![](png/color/24/viettel-idc.png) | Viettel IDC | — | [`viettel-idc`](svg/color/viettel-idc.svg) | [✓](svg/color-dark/viettel-idc.svg) | — | redrawn | [↗](https://portal.viettelidc.com.vn/img/Favicon-IDC.png) |
-| ![](png/color/24/biznet-gio.png) | Biznet Gio | — | [`biznet-gio`](svg/color/biznet-gio.svg) | [✓](svg/color-dark/biznet-gio.svg) | — | redrawn | [↗](https://web-cms.biznetgio.com/uploads/Biznet_GIO_Logo_1_header_78e8b0eceb.webp) |
+| ![](png/color/24/biznet-gio.png) | Biznet Gio | — | [`biznet-gio`](svg/color/biznet-gio.svg) | [✓](svg/color-dark/biznet-gio.svg) | [≤32](svg/small/color/biznet-gio.svg) | redrawn | [↗](https://portal.biznetgio.com/images/logo-biznetgio.svg) |
 | ![](png/color/24/100tb.png) | 100TB | — | [`100tb`](svg/color/100tb.svg) | [✓](svg/color-dark/100tb.svg) | — | redrawn | [↗](https://100tb.io/login) |
 | ![](png/color/24/vollcloud.png) | VollCloud | — | [`vollcloud`](svg/color/vollcloud.svg) | [✓](svg/color-dark/vollcloud.svg) | [≤24](svg/small/color/vollcloud.svg) | vector | [↗](https://vollcloud.com/templates/voll/includes/ws/images/logo.svg) |
 | ![](png/color/24/terabix.png) | Terabix | — | [`terabix`](svg/color/terabix.svg) | [✓](svg/color-dark/terabix.svg) | [≤24](svg/small/color/terabix.svg) | vector | [↗](https://terabix.net/wp-content/uploads/2023/09/Asset-2.svg) |
@@ -378,7 +378,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/cubecloud.png) | CubeCloud · 魔方云 | — | [`cubecloud`](svg/color/cubecloud.svg) | [✓](svg/color-dark/cubecloud.svg) | — | vector | [↗](https://www.cubecloud.net/) |
 | ![](png/color/24/onidel.png) | Onidel | — | [`onidel`](svg/color/onidel.svg) | [✓](svg/color-dark/onidel.svg) | [≤24](svg/small/color/onidel.svg) | vector | [↗](https://onidel.com/onidel-logo-dark.svg) |
 | ![](png/color/24/raksmart.png) | RAKsmart | — | [`raksmart`](svg/color/raksmart.svg) | — | — | redrawn | [↗](https://cn.raksmart.com/static/images/logo3.png) |
-| ![](png/color/24/orangevps.png) | OrangeVPS | — | [`orangevps`](svg/color/orangevps.svg) | — | — | redrawn | [↗](https://orangevps.com/wp-content/uploads/2026/06/cropped-IMG_3369-180x180.png) |
+| ![](png/color/24/orangevps.png) | OrangeVPS | — | [`orangevps`](svg/color/orangevps.svg) | — | — | redrawn | [↗](https://orangevps.com/wp-content/uploads/2026/06/cropped-IMG_3369.png) |
 | ![](png/color/24/tnahosting.png) | TNAHosting | — | [`tnahosting`](svg/color/tnahosting.svg) | [✓](svg/color-dark/tnahosting.svg) | [≤24](svg/small/color/tnahosting.svg) | redrawn | [↗](https://tnahosting.net/wp-content/uploads/2025/10/cropped-favicon-192x192.png) |
 | ![](png/color/24/ethernet-servers.png) | Ethernet Servers | — | [`ethernet-servers`](svg/color/ethernet-servers.svg) | [✓](svg/color-dark/ethernet-servers.svg) | [≤24](svg/small/color/ethernet-servers.svg) | redrawn | [↗](https://www.ethernetservers.com/templates/lagom2/assets/img/favicons/favicon-192.png) |
 | ![](png/color/24/lightlayer.png) | LightLayer | — | [`lightlayer`](svg/color/lightlayer.svg) | [✓](svg/color-dark/lightlayer.svg) | [≤32](svg/small/color/lightlayer.svg) | redrawn | [↗](https://lightlayer.net/favicon.ico) |
@@ -386,7 +386,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/acckcloud.png) | ACCK Cloud | — | [`acckcloud`](svg/color/acckcloud.svg) | [✓](svg/color-dark/acckcloud.svg) | [≤24](svg/small/color/acckcloud.svg) | vector | [↗](https://acck.io/assets/HomeDefault-BGAv2I4p.js) |
 | ![](png/color/24/desivps.png) | DesiVPS | — | [`desivps`](svg/color/desivps.svg) | [✓](svg/color-dark/desivps.svg) | [≤32](svg/small/color/desivps.svg) | redrawn | [↗](https://www.desivps.com/assets/img/logo.png) |
 | ![](png/color/24/halocloud.png) | HaloCloud | — | [`halocloud`](svg/color/halocloud.svg) | [✓](svg/color-dark/halocloud.svg) | [≤24](svg/small/color/halocloud.svg) | redrawn | [↗](https://my.halocloud.net/favicon.ico) |
-| ![](png/color/24/bytevirt.png) | ByteVirt | — | [`bytevirt`](svg/color/bytevirt.svg) | [✓](svg/color-dark/bytevirt.svg) | — | redrawn | [↗](https://t.me/bytevirt) |
+| ![](png/color/24/bytevirt.png) | ByteVirt | — | [`bytevirt`](svg/color/bytevirt.svg) | [✓](svg/color-dark/bytevirt.svg) | [≤32](svg/small/color/bytevirt.svg) | redrawn | [↗](https://t.me/bytevirt) |
 | ![](png/color/24/bestvm.png) | BestVM | 富婆 | [`bestvm`](svg/color/bestvm.svg) | [✓](svg/color-dark/bestvm.svg) | — | redrawn | [↗](https://bestvm.cloud/modules/addons/brand_switcher/assets/bestvm.cloud/logo.png) |
 | ![](png/color/24/rabisu.png) | Rabisu | — | [`rabisu`](svg/color/rabisu.svg) | [✓](svg/color-dark/rabisu.svg) | [≤24](svg/small/color/rabisu.svg) | redrawn | [↗](https://www.rabisu.com/images/favicon.png) |
 | ![](png/color/24/tokyonline.png) | Tokyonline | — | [`tokyonline`](svg/color/tokyonline.svg) | [✓](svg/color-dark/tokyonline.svg) | [≤24](svg/small/color/tokyonline.svg) | redrawn | [↗](https://www.tokyonline.com/favicon.ico) |
