@@ -8615,11 +8615,11 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Isolate the horned F from the official header, fit its alpha outline with Potrace and brighten the blue for dark backgrounds.",
-        "For 16 and 24 px, keep the original proportions and reinforce the horned F contour with a matching stroke."
+        "Rebuild the horned F emblem from the official fnOS header (cross-checked against favicon-144.ico) with exact uniform bar width, circular corner fillets, concentric left-horn moat cut, mirror-symmetric C1-tangent horn curves, and a circular wing arc; lift blue to #5C9CFF on dark surfaces.",
+        "For 16 and 24 px, reinforce the exact geometric path with a matching rounded stroke."
       ],
       "small": {
-        "artwork": "Reinforce the horned F contour with a matching stroke for 16 and 24 px.",
+        "artwork": "Reinforce the exact geometric horned F path with a matching rounded stroke through 24 px.",
         "source": "https://static2.fnnas.com/official/fnos-logo.png",
         "maxSize": 24
       },
