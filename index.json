@@ -3933,16 +3933,16 @@
         "wangsu"
       ],
       "website": "https://wangsu.com",
-      "brandColor": "#005AAB",
-      "source": "https://wangsu.com/favicon.ico",
+      "brandColor": "#005BAC",
+      "source": "https://www.wangsu.com/wos/draft/news/1735006735967/1735006735967_%E7%BD%91%E5%AE%BF%E7%A7%91%E6%8A%80logo208-01.svg",
       "license": "Proprietary brand artwork; no open license identified",
-      "quality": "redrawn",
+      "quality": "vector",
       "processing": [
-        "Normalize the redrawn Wangsu wave mark to the 64-unit canvas, keep lightened #75BFFF in color-dark, and use a bolder, taller single-counter wave silhouette for <= 32 px legibility."
+        "Isolate the flying-saucer ribbon emblem from the official Wangsu website SVG, normalize it to the 64-unit canvas, add lightened #75BFFF in color-dark, and retain the bolder single-counter wave silhouette for <= 32 px legibility."
       ],
       "small": {
-        "source": "https://wangsu.com/favicon.ico",
-        "artwork": "Use the bolder, taller simplified Wangsu wave silhouette at 16, 24, and 32 px.",
+        "source": "https://www.wangsu.com/wos/draft/news/1735006735967/1735006735967_%E7%BD%91%E5%AE%BF%E7%A7%91%E6%8A%80logo208-01.svg",
+        "artwork": "Use a bolder, taller single-counter wave silhouette at 16, 24, and 32 px.",
         "maxSize": 32
       },
       "variants": {
