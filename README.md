@@ -4,9 +4,9 @@
 
 Self-contained cloud, VPS, hosting, and generic infrastructure icons for monitoring dashboards, status pages, directories, and documentation. Load directly via jsDelivr CDN or self-host offline.
 
-当前共收录 **263** 个图标（`vector` 172 · `redrawn` 91；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**144** 个含小尺寸专版）。
+当前共收录 **263** 个图标（`vector` 172 · `redrawn` 91；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**145** 个含小尺寸专版）。
 
-Currently **263** icons (172 `vector`, 91 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **144** compact small masters).
+Currently **263** icons (172 `vector`, 91 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **145** compact small masters).
 
 [![全部图标预览（上：浅色背景，下：深色背景） / All icons on light and dark backgrounds](preview.png)](https://zhdsmy.github.io/vps-icons/preview.html)
 
@@ -342,7 +342,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/advin-servers.png) | Advin Servers | — | [`advin-servers`](svg/color/advin-servers.svg) | [✓](svg/color-dark/advin-servers.svg) | — | vector | [↗](https://advinservers.com/eagle_white.svg) |
 | ![](png/color/24/lunanode.png) | LunaNode | — | [`lunanode`](svg/color/lunanode.svg) | [✓](svg/color-dark/lunanode.svg) | — | vector | [↗](https://raw.githubusercontent.com/glincker/thesvg/8980fb3d96d7e20a5ada9b85db56110d529d3c55/public/icons/lunanode-badge/default.svg) |
 | ![](png/color/24/dedibox.png) | Dedibox | — | [`dedibox`](svg/color/dedibox.svg) | [✓](svg/color-dark/dedibox.svg) | [≤32](svg/small/color/dedibox.svg) | vector | [↗](https://raw.githubusercontent.com/scaleway/ultraviolet/4d3aa101bfbc358782b8353650ccd06fd8df40df/packages/icons/src/components/ProductIcon/assets/primary/dedibox.svg) |
-| ![](png/color/24/ramnode.png) | RamNode | — | [`ramnode`](svg/color/ramnode.svg) | — | — | redrawn | [↗](https://avatars.githubusercontent.com/u/10622353?v=4) |
+| ![](png/color/24/ramnode.png) | RamNode | — | [`ramnode`](svg/color/ramnode.svg) | — | [≤24](svg/small/color/ramnode.svg) | redrawn | [↗](https://avatars.githubusercontent.com/u/10622353?v=4) |
 | ![](png/color/24/hostodo.png) | Hostodo | — | [`hostodo`](svg/color/hostodo.svg) | [✓](svg/color-dark/hostodo.svg) | [≤32](svg/small/color/hostodo.svg) | redrawn | [↗](https://hostodo.com/img/favicon.png) |
 | ![](png/color/24/hosteons.png) | HostEONS | — | [`hosteons`](svg/color/hosteons.svg) | [✓](svg/color-dark/hosteons.svg) | — | redrawn | [↗](https://www.google.com/s2/favicons?domain=hosteons.com&sz=256) |
 | ![](png/color/24/letbox.png) | LetBox | — | [`letbox`](svg/color/letbox.svg) | — | [≤32](svg/small/color/letbox.svg) | redrawn | [↗](https://my.letbox.com/assets/img/logo.png) |

@@ -4052,9 +4052,10 @@
       "Cut the four blocks and central cross out of the rounded badge in mono."
     ],
     "small": {
-      "artwork": "Use the standalone rounded badge mark at sidebar sizes.",
+      "artwork": "Use a pixel-aligned badge with four upright blocks and a separated central cross at 16–24 px.",
       "source": "https://avatars.githubusercontent.com/u/10622353?v=4"
-    }
+    },
+    "smallMax": 24
   },
   {
     "slug": "hostodo",
