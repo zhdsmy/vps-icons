@@ -4770,18 +4770,18 @@
     ],
     "website": "https://viettelidc.com.vn/",
     "brandColor": "#ED1B2F",
-    "source": "https://portal.viettelidc.com.vn/img/Favicon-IDC.png",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Viettel_Group_en_logo.svg",
     "license": "Proprietary brand artwork; no open license identified",
-    "quality": "redrawn",
+    "quality": "vector",
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Reconstruct the single curved V from Viettel IDC’s customer portal icon; its rounded fold also appears in the portal header.",
-      "Lift the red fill on dark surfaces for higher contrast."
+      "Extract the curved V lettermark directly from the official Viettel Group brand vector (verified pixel-identical to the 200 px Viettel IDC portal favicon and header logo).",
+      "Normalize to a 56-unit width centered on a 64x64 viewBox using Viettel IDC's #ED1B2F red on light surfaces and #FF4757 on dark surfaces."
     ],
     "small": {
       "artwork": "Use the isolated brand mark at sidebar sizes.",
-      "source": "https://portal.viettelidc.com.vn/img/Favicon-IDC.png"
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Viettel_Group_en_logo.svg"
     }
   },
   {
