@@ -4759,8 +4759,8 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Rebuild the four overlapping ribbon segments, following the curves and sampled inks of the official square icon.",
-        "Deepen the three lower lime-green ribbon segments on light surfaces while retaining the bright greens on dark surfaces."
+        "Rebuild the four overlapping folded-ribbon segments with exact equal-radius circular arcs and 45-degree tangent seams against the official 256 px icon (cross-checked with the 400x120 website header), using a single unified silhouette in monochrome.",
+        "Preserve the vivid official lime-green palette on light surfaces (#91C62D / #A8D752 / #B6DC6A, barely nudging the palest endcap for white-background contrast) and brighten the navy teardrop to #8EA7C4 in color-dark."
       ],
       "small": {
         "artwork": "Use the isolated brand symbol at 16 px.",
