@@ -7291,16 +7291,16 @@
       ],
       "website": "https://my.halocloud.net/",
       "brandColor": "#3D4343",
-      "source": "https://my.halocloud.net/favicon.ico",
+      "source": "https://my.halocloud.net/assets/img/logo.png",
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Trace the dark cloud and blue orbital arc from the client-area icon, checked against its header logo.",
-        "Header source: https://my.halocloud.net/assets/img/logo.png"
+        "Reconstruct the charcoal cloud outline (#3D4343) from two exact concentric circular arcs and a flat base, and the overlapping variable-thickness orbital comet ring from two eccentric circles with C1-tangent star and tail fillets, right break, and horizontal blue gradient (#718CF8 to #4952EF), fitted to the 975x200 header logo.",
+        "Lift the dark-mode cloud to #DCE4E8 and ring gradient to #96ACFF-#6F79FF; reinforce strokes by 1.6 units through 24 px."
       ],
       "small": {
-        "artwork": "Thicken the cloud and orbital arc through 24 px.",
-        "source": "https://my.halocloud.net/favicon.ico",
+        "artwork": "Reinforce the circular cloud outline and orbital comet ring strokes through 24 px.",
+        "source": "https://my.halocloud.net/assets/img/logo.png",
         "maxSize": 24
       },
       "variants": {
