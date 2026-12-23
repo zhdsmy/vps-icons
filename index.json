@@ -7898,10 +7898,11 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Trace the red arc, two-tone wordmark and NETWORK subtitle from the public channel avatar using Potrace. The channel links to the billing portal."
+        "Rebuild the two-tone coral-and-crimson ribbon arch (three fitted circular arcs with the concave left notch over the dotless i), clean rounded-corner geometric High End wordmark (coral gradient High and deep-crimson End) and geometric NETWORK subtitle from scratch against the 320 x 320 public channel avatar, replacing the Potrace trace and using Nano Banana redraws as shape reference.",
+        "Lift the arch, wordmark and subtitle colors for dark surfaces, provide a unified mono silhouette, and pair a bold layered two-tone arch with pixel-aligned coral H and crimson E initials through 32 px."
       ],
       "small": {
-        "artwork": "Pair the arc with bold H and E initials through 32 px.",
+        "artwork": "Pair the layered two-tone concave-notched arch with bold pixel-aligned coral H and crimson E initials through 32 px.",
         "source": "https://t.me/highendnetwork",
         "maxSize": 32
       },
