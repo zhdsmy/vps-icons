@@ -8536,7 +8536,7 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Rebuild the 56-unit rounded green tile (rx 7.8) and four exact mirror-symmetric white leaves with C1-tangent elliptical arcs from the official 400x400 UGREEN NAS storefront icon. Cut the same leaves out with evenodd in monochrome."
+        "Rebuild the 56-unit rounded green tile (rx 7.8) and four exact mirror-symmetric white leaves, each with straight tip edges running tangent into circular arcs, from the official 400x400 UGREEN NAS storefront icon. Cut the same leaves out with evenodd in monochrome."
       ],
       "small": {
         "artwork": "Use the isolated symmetrical four-leaf tile at all sizes.",
@@ -8615,7 +8615,7 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Rebuild the horned F emblem from the official fnOS header (cross-checked against favicon-144.ico) with exact uniform bar width, circular corner fillets, concentric left-horn moat cut, mirror-symmetric C1-tangent horn curves, and a circular wing arc; lift blue to #5C9CFF on dark surfaces.",
+        "Rebuild the horned F emblem from the official fnOS header (cross-checked against favicon-144.ico) with exact uniform bar width, circular corner fillets, an arc-cut left horn, horn curves fitted to the header bitmap, and a circular wing arc; lift blue to #5C9CFF on dark surfaces.",
         "For 16 and 24 px, reinforce the exact geometric path with a matching rounded stroke."
       ],
       "small": {
@@ -8808,10 +8808,10 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Rebuild the 56-unit #0060FF rounded tile (measured 20.3% circular corner radius) and its transparent cutouts—three parallel 45-degree S segments with exact circular arcs, circular dot, and geometric rounded-rect OS—using evenodd so background surfaces show through as in the official 256 px icon; brighten blue to #3B8BFF on dark surfaces."
+        "Rebuild the 56-unit #0060FF rounded tile (measured 20.3% circular corner radius) with three parallel 45-degree S segments with exact circular arcs, circular dot, and geometric rounded-rect OS; fill the official icon's transparent cutouts white so the mark stays legible on every background, and keep them cut out in monochrome; brighten blue to #3B8BFF on dark surfaces."
       ],
       "small": {
-        "artwork": "Omit the small OS lettering and center the enlarged striped S and dot cutouts inside the 56-unit tile through 24 px.",
+        "artwork": "Omit the small OS lettering and center the enlarged striped S and dot inside the 56-unit tile through 24 px.",
         "source": "https://site.istoreos.com/favicon.ico",
         "maxSize": 24
       },
