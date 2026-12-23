@@ -9511,10 +9511,10 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Reconstruct the italic KDDI outlines and curved metallic highlight from the corporate header, omitting the campaign slogan. Cut a curved slit in the monochrome lettering."
+        "Reconstruct the italic KDDI wordmark from the official corporate header bitmap (omitting the campaign slogan and white outer stroke) using uniform italic slant, symmetric sheared elliptical D bowls, and an elliptical radial gradient fitted to the cyan-white horizon sheen; lift dark base to #6884FF with white-cyan sheen and cut a curved horizon slit in the monochrome mark."
       ],
       "small": {
-        "artwork": "Enlarge the signature K and retain its curved highlight.",
+        "artwork": "Enlarge the fitted italic K with its scaled curved horizon sheen at 16–32 px.",
         "source": "https://www.kddi.com/extlib/common/img_new/cmn_logo01.png",
         "maxSize": 32
       },
