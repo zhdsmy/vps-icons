@@ -2591,7 +2591,7 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Reconstruct both angular parts of the L from the official favicon, checking the silhouette against the white header logo."
+      "Redraw the vertical parallelogram and lower-right acute triangle of the angular L mark at exact 40:49 proportions from the 48 px favicon and 50 px white header logo, joining them cleanly at the bottom corner with a single uniform royal blue fill (#3C59BA) and a uniform lifted blue (#899FFF) on dark surfaces."
     ],
     "small": {
       "artwork": "Use the isolated brand symbol at sidebar sizes.",
