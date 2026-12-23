@@ -4139,11 +4139,11 @@
     "format": "svg",
     "hasDark": false,
     "processing": [
-      "Crop the cloud-and-server roundel from the official client-area lockup and reconstruct its inner contours as self-contained paths.",
-      "Size the blue roundel to 52 units, deepen the blue for the white cloud, and use the same disc with a cloud-and-server knockout in monochrome."
+      "Redraw the cloud-and-server roundel from the official 4000x1256 client-area lockup as smooth C1 cubic curves on a 56-unit #009EE2 disc, matching the official server bay curvature, divider weights, indicator dots, and cloud creases.",
+      "Use a single even-odd compound knockout in monochrome and a bolder two-tier arched server-and-cloud compact master through 32 px."
     ],
     "small": {
-      "artwork": "Use a bolder cloud outline and two broad server slots at 16, 24 and 32 px.",
+      "artwork": "Use a bolder cloud outline and two arched server bays on a 56-unit #009EE2 disc at 16, 24, and 32 px.",
       "source": "https://my.letbox.com/assets/img/logo.png"
     },
     "smallMax": 32
