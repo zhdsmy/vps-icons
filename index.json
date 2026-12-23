@@ -4867,7 +4867,7 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Trace the official isolated blue-to-violet shark-fin mark from Sharktech's claimed Trustpilot profile (direct sharktech.net asset fails TLS handshake), add brightened color-dark gradient, and reinforce strokes at 16/24 px."
+        "Fit exact C1-smooth cubic Bezier curves and diagonal bright azure-to-electric-violet gradient (#4479EE through #525BE0 to #6225CB) directly against the official 1844x1380 Sharktech shark-fin logo (matching the official 48 px website favicon palette), add lifted dark-mode gradient stops, and reinforce strokes through 24 px."
       ],
       "small": {
         "artwork": "Use the stroke-reinforced shark-fin mark at 16 and 24 px.",
