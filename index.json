@@ -7074,11 +7074,11 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Geometrically reconstruct the two-color 4x4 segmented globe from the site icon with crisp transparent latitude and longitude gaps.",
-        "Use a simplified 3x3 segmented globe with wider gaps at 16 and 24 px so small renders stay crisp."
+        "Geometrically reconstruct the two-color 4x4 segmented globe with exact circular outer arcs and concentric circular meridian arcs (uniform 3.4-unit meridian and 3.6-unit latitude gaps, removing the prior polyline segments and flattened poles); live site returned HTTP 403 bot protection and was not bypassed, so geometry follows the existing icon model.",
+        "Use a simplified 3x3 segmented globe with true circular arcs and wider gaps at 16 and 24 px so small renders stay crisp."
       ],
       "small": {
-        "artwork": "Use a simplified bolder two-tone segmented globe with wider latitude and meridian gaps for 16 and 24 px.",
+        "artwork": "Use a simplified 3x3 two-tone segmented globe built from exact circular arcs with wider latitude and meridian gaps for 16 and 24 px.",
         "source": "https://tnahosting.net/wp-content/uploads/2025/10/cropped-favicon-192x192.png",
         "maxSize": 24
       },
