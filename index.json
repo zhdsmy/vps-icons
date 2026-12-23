@@ -6790,10 +6790,10 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Redraw the site logo shown on 100tb.io pages (bg-accent-600 #3B5DE7 rounded tile with a white bold 1); the cloud favicon is the Sakura template default. Knock the 1 out of the tile for mono."
+        "Redraw the CSS-rendered site logo shown on 100tb.io and 100tb.io/login (bg-accent-600 #3B5DE7 rounded tile with a white bold Inter-proportioned numeral 1, optically centered on a 56-unit pixel-aligned tile); ignore the Sakura template default cloud favicon. Lift the tile to #5578FF for dark backgrounds and knock the 1 out of the tile for mono."
       ],
       "small": {
-        "artwork": "Use the standalone brand mark at 16 px.",
+        "artwork": "Use the pixel-aligned 56-unit rounded tile with optically centered bold 1 down to 16 px.",
         "source": "https://100tb.io/login"
       },
       "variants": {
