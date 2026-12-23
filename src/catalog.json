@@ -2640,10 +2640,10 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Reconstruct the cloud outline, the two tapering leaves and the three stepped fragments from the official transparent wordmark. Use brand blue on light surfaces, brightened blue on dark surfaces, and a stroke-reinforced compact master without the three tiny bottom fragments through 24 px."
+      "Redraw the three-lobe cloud outline, the fuller sweeping left blade and slender right blade, the four-step staircase notch, and the three detached bottom pixel fragments from the 1202x310 official header logo, colored in brand blue (#034DFF) sampled from the 48 px favicon. Use brightened blue (#4C8EFF) on dark surfaces and a stroke-reinforced compact master without microscopic bottom notches through 24 px."
     ],
     "small": {
-      "artwork": "Reinforce the cloud and leaf stroke weight and omit the three microscopic bottom fragments at 16–24 px.",
+      "artwork": "Reinforce the cloud and dual-leaf silhouette with a clean closed lower-right base and omit the three microscopic bottom fragments at 16–24 px.",
       "source": "https://www.yecaoyun.com/Public/Home/img/logo.png"
     },
     "smallMax": 24
