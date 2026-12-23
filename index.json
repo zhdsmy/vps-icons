@@ -7951,10 +7951,11 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Isolate the circuit-cloud B from the official black-on-white wordmark and trace its shape with Potrace. Reverse the ink on dark surfaces."
+        "Rebuild the circuit-cloud B emblem with exact mathematical circular arcs, rounded top cap, uniform stroke widths and crisp circular terminals against the official 5682 x 1789 wordmark, using Nano Banana redraws as shape reference.",
+        "Reverse the ink cleanly on dark surfaces and provide a thickened geometric small variant through 24 px."
       ],
       "small": {
-        "artwork": "Thicken the cloud and B. Simplify the three terminals through 24 px.",
+        "artwork": "Use the rebuilt geometric circuit-cloud B with thickened cloud, B bowls, terminal pins and circular nodes through 24 px.",
         "source": "https://cloud.boil.network/assets/img/logo.png",
         "maxSize": 24
       },
