@@ -5730,10 +5730,10 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Isolate the crested bird from the PittQiao company wordmark. Use Potrace to retain the eye and to separate the orange, teal and navy shapes."
+      "Rebuild the crested bird emblem from the official PittQiao lockup (cross-checked against pni.com.tw icon@512) with smooth manual Bezier curves, four crisp neck feather tufts, circular three-lobe cloud arcs, and tucked color layers without dark inter-shape seams."
     ],
     "small": {
-      "artwork": "Shorten the fine curves and enlarge the eye of the bird through 24 px.",
+      "artwork": "Use a bolder, simplified bird silhouette with a smooth neck, larger eye, and thicker beak through 24 px.",
       "source": "https://www.pqs.pw/assets/img/logo.png"
     },
     "smallMax": 24
