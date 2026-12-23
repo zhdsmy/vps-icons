@@ -2439,10 +2439,10 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Redraw the sun rays, exposed center, three cloud lobes and four rounded rain strokes from the official header. Deepen light-mode contrast on white while preserving bright color-dark tones, keep the open space between sun and cloud in monochrome, and simplify to three bold rain strokes at <= 24 px."
+      "Redraw the 8-point rounded-tip sun star, coral center, four-lobe cloud with uniform moat cutout, and four 33.4-degree raindrop capsules from the official 1120x390 header logo. Deepen light-mode fills for white-background legibility while matching the official dark header palette in color-dark, preserve all transparent separations in mono, and simplify to three bold pixel-pitched rain strokes at <= 24 px."
     ],
     "small": {
-      "artwork": "Use the simplified sun, cloud, and three bold raindrop strokes at 16 and 24 px.",
+      "artwork": "Use the pixel-aligned cloud bottom with three bold evenly spaced raindrop strokes at 16 and 24 px.",
       "source": "https://www.rainyun.com/img/logo.d193755d.png"
     },
     "smallMax": 24
