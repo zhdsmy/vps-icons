@@ -5485,10 +5485,10 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Separate the blue cloud sweep and purple rising arrow of the official favicon. Rebuild each gradient and preserve the negative space."
+      "Reconstruct the multi-layered blue cloud, fading silver-gray to lavender underside sweep, and three-fold rising purple arrow from the 1192 x 924 official mark using smooth low-node cubic Beziers; lift the cloud blues, silver-lavender ribbon, and violet folds in color-dark."
     ],
     "small": {
-      "artwork": "Use the standalone brand mark at 16 px.",
+      "artwork": "Use the standalone multi-layered cloud-and-arrow mark at sidebar sizes.",
       "source": "https://www.ciyundata.com/favicon.ico"
     }
   },
