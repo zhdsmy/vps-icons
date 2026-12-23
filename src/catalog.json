@@ -4483,11 +4483,11 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Reconstruct the two interlocking rounded frames and central diagonal from the official header and favicon.",
-      "Open the two frame breaks in the compact master so the interlocking geometry stays distinct at 16 and 24 px."
+      "Redraw the interlocking rounded frames and central N on an exact 8x8 (7-unit bar) lattice from the official 2232x657 header lockup, using exact radius-7 circular outer corners, sharp inner corners, 1.7-unit frame breaks, and 180-degree symmetric N diagonal geometry.",
+      "Widen the two interlocking frame breaks to 4.4 units in the compact master so the separation remains distinct at 16 and 24 px."
     ],
     "small": {
-      "artwork": "Widen the two interlocking frame breaks for 16 and 24 px.",
+      "artwork": "Widen the two interlocking frame breaks to 4.4 units while preserving exact radius-7 circular corners at 16 and 24 px.",
       "source": "https://www.unicloud.com/upload/images/2024/7/1fd82770e622c26c.png"
     },
     "smallMax": 24
