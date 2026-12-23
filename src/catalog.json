@@ -333,14 +333,15 @@
     "format": "svg",
     "hasDark": false,
     "processing": [
-      "Hand-draw the blue rounded-square badge and pixelated U mark as clean SVG against the 512 x 512 official GitHub organization avatar, optically sized to 50 x 50 with matching badge-cutout monochrome and bolder pixel blocks at 16 and 24 px."
+      "Hand-draw the royal blue rounded-square badge with subtle curved light-and-dark background arc bands, white-to-ice-blue gradient U mark with a sharp right-angle top-right arm, and the exact 10-block top-left pixel dissolve grid against the 460 x 460 official GitHub organization avatar, removing drop shadows and the bottom orange rim stroke.",
+      "Export a badge-cutout monochrome silhouette and provide a pixel-grid-aligned 16, 24, and 32 px small variant with bolder pixel blocks."
     ],
     "small": {
-      "artwork": "Use the optically sized badge and U mark with bolder pixel blocks at 16 and 24 px.",
+      "artwork": "Use the pixel-grid-aligned blue badge and bold U mark with crisp 5-block top-left pixel dissolve at 16, 24, and 32 px.",
       "source": "https://avatars.githubusercontent.com/u/14289247?v=4&s=512"
     },
     "sourcePage": "https://github.com/ucloud",
-    "smallMax": 24
+    "smallMax": 32
   },
   {
     "slug": "ctyun",
