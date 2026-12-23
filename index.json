@@ -3646,7 +3646,7 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Redraw the rounded italic Z and the slightly slanted circular field of the original site icon. Recreate the blue-to-violet gradient with lifted dark-mode stops and punch the Z out of the circular badge in monochrome."
+        "Redraw the -54-degree tilted elliptical badge (exact 29x26.15 semi-axes) and 180-degree symmetric rounded italic Z from the 512 px official site icon. Recreate the diagonal blue-to-violet gradient (#024AAD through #5558C5 to #C96CE6) with lifted dark-mode stops and punch the Z out of the badge in monochrome."
       ],
       "small": {
         "artwork": "Use the isolated brand symbol at sidebar sizes.",
