@@ -6735,17 +6735,17 @@
       ],
       "website": "https://www.biznetgio.com/",
       "brandColor": "#158B38",
-      "source": "https://web-cms.biznetgio.com/uploads/Biznet_GIO_Logo_1_header_78e8b0eceb.webp",
+      "source": "https://portal.biznetgio.com/images/logo-biznetgio.svg",
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Redraw the isolated green B ribbon from the official Biznet GioCloud header and use a directional gradient for the folded surface.",
-        "Lift the green stops for dark backgrounds.",
-        "Deepen the lightest lime stops on white to keep the thin ribbon sweep continuous."
+        "Redraw the isolated 3D folded green B ribbon from the high-resolution embedded 1865 x 834 PNG inside the official Biznet GIO portal SVG, modeling all four folded ribbon faces and three smooth fold creases with directional emerald-to-lime gradients.",
+        "Lift the emerald and lime stops in color-dark for #111827 backgrounds."
       ],
       "small": {
-        "artwork": "Use the isolated brand mark at sidebar sizes.",
-        "source": "https://web-cms.biznetgio.com/uploads/Biznet_GIO_Logo_1_header_78e8b0eceb.webp"
+        "artwork": "Use an optically thickened 4-face folded B ribbon with deepened light-mode lime stops at 16, 24, and 32 px.",
+        "source": "https://portal.biznetgio.com/images/logo-biznetgio.svg",
+        "maxSize": 32
       },
       "variants": {
         "svg": [
