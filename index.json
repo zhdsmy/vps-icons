@@ -6529,11 +6529,11 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Reconstruct the three bold segments of the globe dome above the GAINET wordmark with fuller arc height faithful to the official header. Adapt the white silhouette to charcoal on light backgrounds.",
-        "Broaden the three globe bands further in the compact master through 32 px."
+        "Redraw the three sweeping tapered globe-dome blades above the GAINET wordmark from the official 126x34 white header logo as smooth cubic curves matching the official wide arch, sharp tips, and narrow inter-blade gaps. Adapt white ink to charcoal #333333 on light backgrounds.",
+        "Boost arch height and blade weights with cleanly opened inter-blade gaps in the compact master through 32 px."
       ],
       "small": {
-        "artwork": "Use a taller three-segment globe with broader strokes through 32 px.",
+        "artwork": "Use a taller, bolder three-blade dome with widened inter-blade separation through 32 px.",
         "source": "https://libs.zzidc.com/zzidccom/images/common/logo.png",
         "maxSize": 32
       },
