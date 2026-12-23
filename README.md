@@ -280,7 +280,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/neburst.png) | Neburst Networks | 奶爸 | [`neburst`](svg/color/neburst.svg) | [✓](svg/color-dark/neburst.svg) | [≤24](svg/small/color/neburst.svg) | vector | [↗](https://neburst.com/favicon.svg) |
 | ![](png/color/24/rainyun.png) | RainYun · 雨云 | — | [`rainyun`](svg/color/rainyun.svg) | [✓](svg/color-dark/rainyun.svg) | [≤24](svg/small/color/rainyun.svg) | redrawn | [↗](https://www.rainyun.com/img/logo.d193755d.png) |
 | ![](png/color/24/lcayun.png) | Lcayun · 莱卡云 | — | [`lcayun`](svg/color/lcayun.svg) | [✓](svg/color-dark/lcayun.svg) | [≤24](svg/small/color/lcayun.svg) | redrawn | [↗](https://www.lcayun.com/themes/web/LcayunM1/assets/img/logo.png) |
-| ![](png/color/24/lightnode.png) | LightNode | — | [`lightnode`](svg/color/lightnode.svg) | [✓](svg/color-dark/lightnode.svg) | — | redrawn | [↗](https://www.lightnode.com/static/images/header-logo.png) |
+| ![](png/color/24/lightnode.png) | LightNode | — | [`lightnode`](svg/color/lightnode.svg) | [✓](svg/color-dark/lightnode.svg) | — | redrawn | [↗](https://avatars.githubusercontent.com/u/140844402?v=4) |
 | ![](png/color/24/conoha.png) | ConoHa | — | [`conoha`](svg/color/conoha.svg) | — | — | vector | [↗](https://support.conoha.jp) |
 | ![](png/color/24/naver-cloud.png) | NAVER Cloud Platform | — | [`naver-cloud`](svg/color/naver-cloud.svg) | — | — | vector | [↗](https://www.ncloud.com/img/ncp-logo-shd.svg) |
 | ![](png/color/24/nhn-cloud.png) | NHN Cloud | — | [`nhn-cloud`](svg/color/nhn-cloud.svg) | [✓](svg/color-dark/nhn-cloud.svg) | [≤32](svg/small/color/nhn-cloud.svg) | vector | [↗](https://docs.nhncloud.com/ko/img/favicons/safari-pinned-tab.svg) |

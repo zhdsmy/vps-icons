@@ -3464,15 +3464,15 @@
       ],
       "website": "https://www.lightnode.com/",
       "brandColor": "#33D6FF",
-      "source": "https://www.lightnode.com/static/images/header-logo.png",
+      "source": "https://avatars.githubusercontent.com/u/140844402?v=4",
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Optically size the geometric LightNode emblem to 50 x 45 on the 64-unit canvas, deepen light-mode cyan (#0CC2F2) for white backgrounds, and add a brightened color-dark variant."
+        "Redraw the overlapping periwinkle right triangle (#4C91FF), taller vivid cyan semicircular arch (#33D6FF), and royal azure intersection (#0F7AFF) at exact 420:365 proportions from the official 460 px GitHub organization emblem (cross-checked against the site header logo without the wordmark or registered mark). Lift dark-mode blues slightly for dark surfaces and carve a clean diagonal separation in monochrome."
       ],
       "small": {
         "artwork": "Use the isolated brand symbol at sidebar sizes.",
-        "source": "https://www.lightnode.com/static/images/header-logo.png"
+        "source": "https://avatars.githubusercontent.com/u/140844402?v=4"
       },
       "variants": {
         "svg": [

@@ -1,9 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <g transform="translate(3.429 3.429) scale(0.89286)">
-    <g transform="matrix(0.9333 0 0 0.9333 4 6.8)">
-    <path fill="#4c91ff" d="M0 0 45 54H0Z"/>
-    <path fill="#0CC2F2" d="M22 54V19a19 19 0 0 1 38 0v35Z"/>
-    <path fill="#0f7aff" d="M22 54V26L45 54Z"/>
-  </g>
-  </g>
+  <path fill="#33d6ff" d="M24.41 55.46V25.83A17.295 17.295 0 0 1 59 25.83V55.46Z"/>
+  <path fill="#4c91ff" d="M5 10.34 24.65 33.33V55.46H5Z"/>
+  <path fill="#0f7aff" d="M24.41 33.05 43.57 55.46H24.41Z"/>
 </svg>
