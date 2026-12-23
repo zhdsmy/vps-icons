@@ -4,9 +4,9 @@
 
 Self-contained cloud, VPS, hosting, and generic infrastructure icons for monitoring dashboards, status pages, directories, and documentation. Load directly via jsDelivr CDN or self-host offline.
 
-当前共收录 **263** 个图标（`vector` 173 · `redrawn` 90；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**149** 个含小尺寸专版）。
+当前共收录 **263** 个图标（`vector` 173 · `redrawn` 90；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**150** 个含小尺寸专版）。
 
-Currently **263** icons (173 `vector`, 90 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **149** compact small masters).
+Currently **263** icons (173 `vector`, 90 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **150** compact small masters).
 
 [![全部图标预览（上：浅色背景，下：深色背景） / All icons on light and dark backgrounds](preview.png)](https://zhdsmy.github.io/vps-icons/preview.html)
 
@@ -292,7 +292,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/unicom-cloud.png) | China Unicom Cloud · 联通云 | — | [`unicom-cloud`](svg/color/unicom-cloud.svg) | [✓](svg/color-dark/unicom-cloud.svg) | [≤24](svg/small/color/unicom-cloud.svg) | redrawn | [↗](https://www.cucloud.cn/templets/1/default/images/about-woyun-logo.png) |
 | ![](png/color/24/west-cn.png) | West.cn · 西部数码 | — | [`west-cn`](svg/color/west-cn.svg) | [✓](svg/color-dark/west-cn.svg) | [≤24](svg/small/color/west-cn.svg) | redrawn | [↗](https://m.west.cn/images/brand/cn-logo.webp) |
 | ![](png/color/24/hncloud.png) | HNCloud · 华纳云 | — | [`hncloud`](svg/color/hncloud.svg) | [✓](svg/color-dark/hncloud.svg) | [≤24](svg/small/color/hncloud.svg) | redrawn | [↗](https://www.hncloud.com/static/images/home/company-logo.jpg) |
-| ![](png/color/24/henghost.png) | Henghost · 恒创科技 | — | [`henghost`](svg/color/henghost.svg) | [✓](svg/color-dark/henghost.svg) | — | redrawn | [↗](https://www.henghost.com/favicon.ico) |
+| ![](png/color/24/henghost.png) | Henghost · 恒创科技 | — | [`henghost`](svg/color/henghost.svg) | [✓](svg/color-dark/henghost.svg) | [≤16](svg/small/color/henghost.svg) | redrawn | [↗](https://www.henghost.com/favicon.ico) |
 | ![](png/color/24/wangsu.png) | Wangsu · 网宿科技 | — | [`wangsu`](svg/color/wangsu.svg) | [✓](svg/color-dark/wangsu.svg) | [≤32](svg/small/color/wangsu.svg) | redrawn | [↗](https://wangsu.com/favicon.ico) |
 | ![](png/color/24/kt-cloud.png) | kt cloud | — | [`kt-cloud`](svg/color/kt-cloud.svg) | [✓](svg/color-dark/kt-cloud.svg) | — | vector | [↗](https://upload.wikimedia.org/wikipedia/commons/2/22/KT_Corp_2D_logo.svg) |
 | ![](png/color/24/akkocloud.png) | AkkoCloud | — | [`akkocloud`](svg/color/akkocloud.svg) | [✓](svg/color-dark/akkocloud.svg) | [≤32](svg/small/color/akkocloud.svg) | redrawn | [↗](https://www.akkocloud.com/templates/akko/assets/img/logo-1.png) |

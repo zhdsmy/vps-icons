@@ -2794,12 +2794,13 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Reconstruct the square field optically scaled to 50×50 and the two HC letterforms from the 256 px company favicon. Lift the blue tile on dark surfaces and punch HC out of the square badge in monochrome."
+      "Hand-reconstructed the optically scaled 50×50 #328DDB square tile and exact subpixel H and C cubic-Bezier letterforms directly from the 256 px official favicon PNG without font outline extraction (matching H stem/crossbar weights, C bowl curvature, and asymmetric angled terminals). Lift the blue tile (#4DA3F5) on dark surfaces, punch HC out of the square badge in monochrome, and add a 4-unit pixel-aligned 16 px small variant for crisp edge and stroke legibility."
     ],
     "small": {
-      "artwork": "Use the isolated brand symbol at sidebar sizes.",
+      "artwork": "Use a 4-unit pixel-aligned HC tile at 16 px for razor-sharp square edges and letter strokes.",
       "source": "https://www.henghost.com/favicon.ico"
-    }
+    },
+    "smallMax": 16
   },
   {
     "slug": "wangsu",
