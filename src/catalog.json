@@ -4717,18 +4717,18 @@
     ],
     "website": "https://www.iij.ad.jp/",
     "brandColor": "#595656",
-    "source": "https://www.iij.ad.jp/favicon.ico",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/23/Internet_Initiative_Japan_logo.svg",
     "license": "Proprietary brand artwork; no open license identified",
-    "quality": "redrawn",
+    "quality": "vector",
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Reconstruct the two slab-serif I forms, hooked J and red dot from the official browser icon; retain the entire monogram.",
-      "Use taller stems, four-unit slab serifs, a wider J hook and a distinct red dot in the compact monogram."
+      "Extract the IIJ monogram and red dot directly from the official IIJ corporate vector (verified against the 152 px favicon and OGP banner), omitting the 'Internet Initiative Japan' wordmark.",
+      "Normalize to a 58-unit width on a 64x64 viewBox, preserving exact slab-serif thickness and the cradling J-hook-to-dot join; provide white lettering with a brightened #FF537D dot on dark surfaces."
     ],
     "small": {
-      "artwork": "Use reinforced IIJ lettering, one-pixel slab serifs at 16 px, and a separate dot through 24 px.",
-      "source": "https://www.iij.ad.jp/favicon.ico"
+      "artwork": "Use reinforced IIJ lettering with 4-unit slab serifs, wider I2-to-J spacing, and a 16 px grid-aligned crimson dot nestled cleanly inside the J cradle through 24 px.",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/23/Internet_Initiative_Japan_logo.svg"
     },
     "smallMax": 24
   },

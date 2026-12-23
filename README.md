@@ -4,9 +4,9 @@
 
 Self-contained cloud, VPS, hosting, and generic infrastructure icons for monitoring dashboards, status pages, directories, and documentation. Load directly via jsDelivr CDN or self-host offline.
 
-当前共收录 **263** 个图标（`vector` 176 · `redrawn` 87；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**152** 个含小尺寸专版）。
+当前共收录 **263** 个图标（`vector` 177 · `redrawn` 86；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**152** 个含小尺寸专版）。
 
-Currently **263** icons (176 `vector`, 87 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **152** compact small masters).
+Currently **263** icons (177 `vector`, 86 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **152** compact small masters).
 
 [![全部图标预览（上：浅色背景，下：深色背景） / All icons on light and dark backgrounds](preview.png)](https://zhdsmy.github.io/vps-icons/preview.html)
 
@@ -367,7 +367,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/zzidc.png) | ZZIDC · 景安网络 | — | [`zzidc`](svg/color/zzidc.svg) | [✓](svg/color-dark/zzidc.svg) | [≤32](svg/small/color/zzidc.svg) | redrawn | [↗](https://libs.zzidc.com/zzidccom/images/common/logo.png) |
 | ![](png/color/24/xinnet.png) | Xinnet · 新网 | — | [`xinnet`](svg/color/xinnet.svg) | [✓](svg/color-dark/xinnet.svg) | — | redrawn | [↗](https://imgi.xinnet.com/static/xinnet/images/newIndex/logo.1a7a2e6.png) |
 | ![](png/color/24/vpsor.png) | GYStack · 硅云 | — | [`vpsor`](svg/color/vpsor.svg) | [✓](svg/color-dark/vpsor.svg) | — | redrawn | [↗](https://cdn.vpsor.cn/2.0/img/banner/footer/logo-foot.png) |
-| ![](png/color/24/iij.png) | Internet Initiative Japan | — | [`iij`](svg/color/iij.svg) | [✓](svg/color-dark/iij.svg) | [≤24](svg/small/color/iij.svg) | redrawn | [↗](https://www.iij.ad.jp/favicon.ico) |
+| ![](png/color/24/iij.png) | Internet Initiative Japan | — | [`iij`](svg/color/iij.svg) | [✓](svg/color-dark/iij.svg) | [≤24](svg/small/color/iij.svg) | vector | [↗](https://upload.wikimedia.org/wikipedia/commons/2/23/Internet_Initiative_Japan_logo.svg) |
 | ![](png/color/24/hicloud.png) | Chunghwa Telecom hicloud · 中华电信 hicloud | — | [`hicloud`](svg/color/hicloud.svg) | [✓](svg/color-dark/hicloud.svg) | [≤32](svg/small/color/hicloud.svg) | vector | [↗](https://www.cht.com.tw/home/eshop/-/media/web/images/logo/cht_logo.svg) |
 | ![](png/color/24/viettel-idc.png) | Viettel IDC | — | [`viettel-idc`](svg/color/viettel-idc.svg) | [✓](svg/color-dark/viettel-idc.svg) | — | redrawn | [↗](https://portal.viettelidc.com.vn/img/Favicon-IDC.png) |
 | ![](png/color/24/biznet-gio.png) | Biznet Gio | — | [`biznet-gio`](svg/color/biznet-gio.svg) | [✓](svg/color-dark/biznet-gio.svg) | [≤32](svg/small/color/biznet-gio.svg) | redrawn | [↗](https://portal.biznetgio.com/images/logo-biznetgio.svg) |
