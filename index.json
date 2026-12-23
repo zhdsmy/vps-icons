@@ -4971,16 +4971,18 @@
         "krypt.com"
       ],
       "website": "https://www.krypt.com",
-      "brandColor": "#20A7DF",
+      "brandColor": "#20A5E0",
       "source": "https://www.linkedin.com/showcase/kryptcom/",
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Optically size the Kr rounded-square badge to 50 x 50, deepen light-mode cyan (#0094D4) for white backgrounds, add bright #2AC3FF in color-dark, and punch Kr out of the badge in monochrome."
+        "Hand-reconstruct the Kr letterforms, upper-right 98 atomic number, and 50x50 optically sized rounded-square badge against the official LinkedIn Showcase avatar and 48 px website favicon.",
+        "Keep deepened #0094D4 on light surfaces for white-text contrast, use exact official cyan #20A5E0 on dark surfaces (improving white-text contrast over #2AC3FF), punch Kr 98 out in monochrome, and add a 16 px pixel-aligned Kr small variant omitting sub-pixel 98."
       ],
       "small": {
-        "artwork": "Use the isolated brand symbol at 16 px.",
-        "source": "https://www.linkedin.com/showcase/kryptcom/"
+        "artwork": "Use a 16 px pixel-aligned Kr rounded-square badge omitting the sub-pixel 98 numeral.",
+        "source": "https://www.linkedin.com/showcase/kryptcom/",
+        "maxSize": 16
       },
       "variants": {
         "svg": [
