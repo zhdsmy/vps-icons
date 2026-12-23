@@ -3487,18 +3487,18 @@
       "atlantic.net"
     ],
     "website": "https://www.atlantic.net",
-    "brandColor": "#1B38DB",
-    "source": "https://www.atlantic.net/wp-content/themes/anet/img/site/icons/icon-512-any.png",
+    "brandColor": "#153DDB",
+    "source": "https://www.atlantic.net/resources/images/anet/anet-logo-default.svg",
     "license": "Proprietary brand artwork; no open license identified",
-    "quality": "redrawn",
+    "quality": "vector",
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Normalize the redrawn spiral galaxy emblem, brighten dark-mode indigo (#8FA2FF), and reinforce the vertically boosted <= 32 px small variant for 16 px legibility."
+      "Extract the six official spiral galaxy paths from Atlantic.Net's press-room brand SVG, normalize them to 58 units width on the 64-unit canvas, brighten dark-mode indigo (#8FA2FF), and vertically boost and stroke-reinforce the exact official paths for <= 32 px legibility."
     ],
     "small": {
-      "artwork": "Use the stroke-reinforced vertically boosted Atlantic.Net spiral at 16, 24, and 32 px.",
-      "source": "https://www.atlantic.net/wp-content/themes/anet/img/site/icons/icon-512-any.png"
+      "artwork": "Use the vertically boosted, stroke-reinforced official Atlantic.Net spiral at 16, 24, and 32 px.",
+      "source": "https://www.atlantic.net/resources/images/anet/anet-logo-default.svg"
     },
     "smallMax": 32
   },
