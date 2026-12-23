@@ -3751,15 +3751,15 @@
       ],
       "website": "https://ecloud.10086.cn:443/portal",
       "brandColor": "#0085CF",
-      "source": "https://ecloud.eos-guangzhou-1.cmecloud.cn/fe/favicon.ico",
+      "source": "https://ecloud.eos-guangzhou-1.cmecloud.cn/op-portal-static/static/images/home/ecloud-logo.png",
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Normalize the redrawn China Mobile eCloud mark to the 64-unit canvas, add a brightened color-dark variant, and provide a stroke-reinforced 16/24 px small variant."
+        "Redraw the China Mobile eCloud ribbon mark with exact circular lobes, uniform 4.7-unit ribbon width, seamless top-right dome junction (removing the stray bump), and slanted parallelogram bevel joints on the lime-green (#8DC21F) central S-link from the official 309x44 header logo (cross-checked against the 32 px favicon). Add brightened dark-mode colors and a thickened 5.5-unit small master through 24 px."
       ],
       "small": {
-        "artwork": "Use the stroke-reinforced eCloud mark at 16 and 24 px.",
-        "source": "https://ecloud.eos-guangzhou-1.cmecloud.cn/fe/favicon.ico",
+        "artwork": "Use a 5.5-unit stroke-reinforced eCloud ribbon master with preserved central S-link gaps at 16 and 24 px.",
+        "source": "https://ecloud.eos-guangzhou-1.cmecloud.cn/op-portal-static/static/images/home/ecloud-logo.png",
         "maxSize": 24
       },
       "variants": {
