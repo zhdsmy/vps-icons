@@ -1960,10 +1960,11 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Remove the pale cyan favicon tile background so color and monochrome match 1:1 as three clean stacked 3D server blades optically centered at ~49 x 52, add a lifted color-dark variant, and provide a wider-gap 2-vent small variant at <= 24 px."
+      "Hand-draw the three stacked 3D blue server chassis units as clean perspective SVG against the 512 x 512 official mark (removing the pale cyan halftone background), restoring the exact three-point perspective: top unit tilted down showing its underside face, middle unit level showing front and left faces, and bottom unit tilted up showing its top face.",
+      "Add a lifted color-dark variant for #111827 backgrounds, punch out the three vertical vents and status LEDs via evenodd in monochrome, and provide a pixel-grid-aligned 2-vent small variant at 16 and 24 px."
     ],
     "small": {
-      "artwork": "Three wider-spaced server blades with bold twin vents and status lamps at 16 and 24 px.",
+      "artwork": "Three pixel-grid-aligned 3D server blades with true perspective, crisp twin vents, and bold status LEDs at 16 and 24 px.",
       "source": "https://virmach.com/wp-content/uploads/2022/09/cropped-logo.png"
     },
     "smallMax": 24
