@@ -2163,10 +2163,11 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
+      "Reconstruct the two-part five-arm asterisk with exact 5-fold rotational symmetry (72-degree arm spacing, sharp geometric corners, and all five outer tips lying on a single concentric circle arc) against the 400 x 400 official GitHub organization avatar, removing the rounded corners and flat top cap of the prior trace.",
       "Deepen light-mode amber-gold (#DE9100) for white-background legibility while preserving vibrant brand yellow (#FCC237) in color-dark."
     ],
     "small": {
-      "artwork": "Use the complete two-part asterisk.",
+      "artwork": "Use the primary sharp-cornered two-part asterisk at all sizes.",
       "source": "https://avatars.githubusercontent.com/u/260690308?v=4&s=512"
     }
   },
