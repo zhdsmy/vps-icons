@@ -2738,17 +2738,17 @@
     ],
     "website": "https://www.west.cn/",
     "brandColor": "#065396",
-    "source": "https://www.west.cn/favicon.ico",
+    "source": "https://m.west.cn/images/brand/cn-logo.webp",
     "license": "Proprietary brand artwork; no open license identified",
     "quality": "redrawn",
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Normalize the redrawn West.cn emblem to the 64-unit canvas, keep the lightened color-dark blue (#5FB9FF), and simplify the bottom stripes to two bolder bars with a wider W gap at 16 and 24 px."
+      "Redraw the exact circular West.cn emblem (radius 28 on the 64-unit canvas), the white zig-zag W channel, and the three bottom circular-arc stripe bars from the official 504x180 mobile brand logo (cross-checked against the 32 px favicon and 156x56 header logo). Restore the vertical light-to-deep blue gradient (#0074C8 to #002C7C), add a lifted dark-mode blue gradient, and align a simplified two-bar W master to the 4-unit pixel grid through 24 px."
     ],
     "small": {
-      "artwork": "Use the simplified two-bar bottom and wider W-gap West.cn mark at 16 and 24 px.",
-      "source": "https://www.west.cn/favicon.ico"
+      "artwork": "Use a pixel-grid-aligned two-bar bottom and wider W-gap circular master at 16 and 24 px.",
+      "source": "https://m.west.cn/images/brand/cn-logo.webp"
     },
     "smallMax": 24
   },
