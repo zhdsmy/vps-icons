@@ -1389,11 +1389,11 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Hand-draw the bold leading B lettermark as clean SVG against the 814 x 100 official wordmark so the icon stays legible in square 16 to 512 px slots.",
-        "Apply a warm gold linear gradient matching the official B and export a solid monochrome silhouette."
+        "Hand-draw the organic rounded leading B lettermark as clean SVG against the 814 x 100 official wordmark (omitting the dark outline and drop shadow), matching the gently bowed left stem, fuller rounded upper and lower bowls, and rounded-D counter proportions.",
+        "Apply a warm golden-amber vertical linear gradient matching the official B and export a matching evenodd monochrome silhouette."
       ],
       "small": {
-        "artwork": "Use the primary bold B lettermark at 16 px.",
+        "artwork": "Use the primary rounded bold B lettermark at all sizes.",
         "source": "https://bandwagonhost.com/templates/organicbandwagon/images/logo4.png"
       },
       "variants": {
