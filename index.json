@@ -5856,11 +5856,12 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Redraw the cloud and the two colored letters from the official favicon. At small sizes, isolate the WH and adjust the ink for each surface.",
-        "Lift the dark-mode cloud fill and strengthen its light outline so the cloud stays legible on dark surfaces."
+        "Redraw the four-lobe dark navy cloud (#323652) and slab-serif WH monogram (#B2D4DF, #FCAD18) from the official 354x353 favicon (cross-checked against the 1573x366 header), preserving the official high-contrast W downstroke/upstroke weights and H serif geometry.",
+        "Omit the white outer outline on light surfaces, retain a crisp #E8EFF5 outline with lifted #3D4264 cloud fill in color-dark, and use an even-odd WH knockout in monochrome.",
+        "Isolate enlarged pixel-aligned slab-serif WH letters in the compact master through 32 px."
       ],
       "small": {
-        "artwork": "Use the two enlarged WH letters without the surrounding cloud through 32 px.",
+        "artwork": "Use enlarged pixel-aligned slab-serif WH letters without the surrounding cloud through 32 px.",
         "source": "https://webhorizon.net/images/favicon.png",
         "maxSize": 32
       },
