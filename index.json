@@ -7611,15 +7611,17 @@
       ],
       "website": "https://fiberstate.com",
       "brandColor": "#CC0000",
-      "source": "https://psp-logos.uptimerobot.com/logos/2703978_1161659_logo2.png",
+      "source": "https://peeringdb-media-prod.s3.amazonaws.com/media/logos_user_supplied/network-34232-47c49d29.png",
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Rebuild the nested cube, paired Y rails and three red joints from the official status-page lockup. Thicken the rails for small sizes."
+        "Rebuild the 6-fold interlocking pinwheel hexagon frame, triple-rail Y fiber bundle and nine hollow red terminal nodes as exact geometric SVG against the official PeeringDB 728 x 160 logo (cross-checked with the status-page mark), using Nano Banana redraws as shape reference.",
+        "Provide light, white-on-dark and monochrome variants plus a bolded small-size mark with clear pinwheel cuts and solid red terminal nodes through 32 px."
       ],
       "small": {
-        "artwork": "Use the standalone brand mark at 16 px.",
-        "source": "https://psp-logos.uptimerobot.com/logos/2703978_1161659_logo2.png"
+        "artwork": "Use a bolded 6-bar pinwheel hexagon frame with simplified double-chevron Y rails and three solid red terminal dots at 16–32 px.",
+        "source": "https://peeringdb-media-prod.s3.amazonaws.com/media/logos_user_supplied/network-34232-47c49d29.png",
+        "maxSize": 32
       },
       "variants": {
         "svg": [
