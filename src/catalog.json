@@ -2692,10 +2692,10 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Redraw the China Mobile eCloud ribbon mark with exact circular lobes, uniform 4.7-unit ribbon width, seamless top-right dome junction (removing the stray bump), and slanted parallelogram bevel joints on the lime-green (#8DC21F) central S-link from the official 309x44 header logo (cross-checked against the 32 px favicon). Add brightened dark-mode colors and a thickened 5.5-unit small master through 24 px."
+      "Redraw the China Mobile eCloud ribbon mark with exact circular lobes, uniform 4.4-unit ribbon width, seamless top-right dome junction (removing the stray bump), and slanted parallelogram bevel joints on the lime-green (#8DC21F) central S-link from the official 309x44 header logo (cross-checked against the 32 px favicon). Add brightened dark-mode colors and a thickened 5.2-unit small master through 24 px."
     ],
     "small": {
-      "artwork": "Use a 5.5-unit stroke-reinforced eCloud ribbon master with preserved central S-link gaps at 16 and 24 px.",
+      "artwork": "Use a 5.2-unit stroke-reinforced eCloud ribbon master with preserved central S-link gaps at 16 and 24 px.",
       "source": "https://ecloud.eos-guangzhou-1.cmecloud.cn/op-portal-static/static/images/home/ecloud-logo.png"
     },
     "smallMax": 24
