@@ -4,9 +4,9 @@
 
 Self-contained cloud, VPS, hosting, and generic infrastructure icons for monitoring dashboards, status pages, directories, and documentation. Load directly via jsDelivr CDN or self-host offline.
 
-当前共收录 **263** 个图标（`vector` 176 · `redrawn` 87；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**152** 个含小尺寸专版）。
+当前共收录 **263** 个图标（`vector` 175 · `redrawn` 88；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**152** 个含小尺寸专版）。
 
-Currently **263** icons (176 `vector`, 87 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **152** compact small masters).
+Currently **263** icons (175 `vector`, 88 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **152** compact small masters).
 
 [![全部图标预览（上：浅色背景，下：深色背景） / All icons on light and dark backgrounds](preview.png)](https://zhdsmy.github.io/vps-icons/preview.html)
 
@@ -318,7 +318,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/cloudsigma.png) | CloudSigma | — | [`cloudsigma`](svg/color/cloudsigma.svg) | [✓](svg/color-dark/cloudsigma.svg) | [≤24](svg/small/color/cloudsigma.svg) | redrawn | [↗](https://avatars.githubusercontent.com/u/2410618?v=4&s=512) |
 | ![](png/color/24/liteserver.png) | LiteServer | — | [`liteserver`](svg/color/liteserver.svg) | [✓](svg/color-dark/liteserver.svg) | — | redrawn | [↗](https://liteserver.nl/inhoud/uploads/2020/10/favicon.png) |
 | ![](png/color/24/alphavps.png) | AlphaVPS | — | [`alphavps`](svg/color/alphavps.svg) | [✓](svg/color-dark/alphavps.svg) | — | redrawn | [↗](https://dka575ofm4ao0.cloudfront.net/pages-transactional_logos/retina/152862/logo2.png) |
-| ![](png/color/24/host-europe.png) | Host Europe | — | [`host-europe`](svg/color/host-europe.svg) | [✓](svg/color-dark/host-europe.svg) | [≤16](svg/small/color/host-europe.svg) | vector | [↗](https://upload.wikimedia.org/wikipedia/commons/e/e3/Logo-HostEurope-Contrast-2025.svg) |
+| ![](png/color/24/host-europe.png) | Host Europe | — | [`host-europe`](svg/color/host-europe.svg) | [✓](svg/color-dark/host-europe.svg) | [≤16](svg/small/color/host-europe.svg) | redrawn | [↗](https://upload.wikimedia.org/wikipedia/commons/e/e3/Logo-HostEurope-Contrast-2025.svg) |
 | ![](png/color/24/sharktech.png) | Sharktech | — | [`sharktech`](svg/color/sharktech.svg) | [✓](svg/color-dark/sharktech.svg) | [≤24](svg/small/color/sharktech.svg) | redrawn | [↗](https://s3-eu-west-1.amazonaws.com/tpd/logos/59fd07170000ff0005af7aeb/0x0.png) |
 | ![](png/color/24/atlantic-net.png) | Atlantic.Net | — | [`atlantic-net`](svg/color/atlantic-net.svg) | [✓](svg/color-dark/atlantic-net.svg) | [≤32](svg/small/color/atlantic-net.svg) | vector | [↗](https://www.atlantic.net/resources/images/anet/anet-logo-default.svg) |
 | ![](png/color/24/servarica.png) | ServaRICA | — | [`servarica`](svg/color/servarica.svg) | [✓](svg/color-dark/servarica.svg) | [≤24](svg/small/color/servarica.svg) | redrawn | [↗](https://servarica.com/logo-icon.png) |

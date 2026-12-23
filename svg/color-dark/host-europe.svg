@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
-    <linearGradient id="he-gd" gradientUnits="userSpaceOnUse" x1="1.2" y1="37.8" x2="21.4" y2="14.3">
+    <linearGradient id="he-gd" gradientUnits="userSpaceOnUse" x1="8" y1="60" x2="56" y2="4">
       <stop offset="0%" stop-color="#3a98bd"/>
       <stop offset="52%" stop-color="#45bdb5"/>
       <stop offset="100%" stop-color="#72dba5"/>
     </linearGradient>
   </defs>
-  <g fill="url(#he-gd)" transform="matrix(2.374894 0 0 2.374894 5.1993 -29.866)">
-    <path d="M2.31,14.3l-.57,0-.81.1v23.2l.81.11a5.42,5.42,0,0,0,.57,0h1.3a3.11,3.11,0,0,0,.61,0L5,37.64V14.41l-.81-.1-.6-.05H2.31Z"/>
-    <path d="M18.94,14.3l-.57.05-.81.1V37.65l.8.11a5.61,5.61,0,0,0,.59.06h1.3a3.11,3.11,0,0,0,.61,0l.78-.12V14.41l-.81-.1-.6-.05H18.94Z"/>
-    <path d="M6.23,23.06l-.1.51a1.57,1.57,0,0,0,0,.37v.83a1.83,1.83,0,0,0,0,.4l.12.5H16.33l.1-.52c0-.13,0-.26.05-.39a3.75,3.75,0,0,0,0-.82c0-.12,0-.25-.05-.37l-.1-.51Z"/>
-    <path d="M6.23,26.79l-.1.52a1.57,1.57,0,0,0,0,.37v.83a1.74,1.74,0,0,0,0,.39l.12.5H16.33l.1-.52c0-.13,0-.26.05-.39a3.75,3.75,0,0,0,0-.82c0-.12,0-.24-.05-.36l-.1-.52Z"/>
+  <g fill="url(#he-gd)">
+    <rect x="7.4" y="4" width="9.6" height="56" rx="1"/>
+    <rect x="47" y="4" width="9.6" height="56" rx="1"/>
+    <rect x="19.8" y="24.9" width="24.4" height="6.2" rx="1"/>
+    <rect x="19.8" y="33.7" width="24.4" height="6.2" rx="1"/>
   </g>
 </svg>

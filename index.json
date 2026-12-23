@@ -4828,9 +4828,9 @@
       "brandColor": "#237D84",
       "source": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Logo-HostEurope-Contrast-2025.svg",
       "license": "Proprietary brand artwork; no open license identified",
-      "quality": "vector",
+      "quality": "redrawn",
       "processing": [
-        "Extract the four official H monogram paths from the Host Europe press vector (cross-checked against the 60 px and 196 px blog icons) and normalize them symmetrically to 56 units height.",
+        "Rebuild the four H monogram bars as clean rounded rectangles from the proportions of the Host Europe press vector (cross-checked against the 60 px and 196 px blog icons), replacing its uneven traced bar ends.",
         "Apply the diagonal slate-teal-to-green brand gradient sampled from the official touch icon, add a lifted diagonal gradient in color-dark, and add a 16 px pixel-aligned small variant so both horizontal crossbars remain cleanly separated."
       ],
       "small": {
@@ -4976,7 +4976,7 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Hand-reconstruct the Kr letterforms, upper-right 98 atomic number, and 50x50 optically sized rounded-square badge against the official LinkedIn Showcase avatar and 48 px website favicon.",
+        "Hand-reconstruct the Kr letterforms, upper-right 98 atomic number, and 50x50 optically sized rounded-square badge against the official LinkedIn Showcase avatar and 48 px website favicon. Match the official K and r stem weight.",
         "Keep deepened #0094D4 on light surfaces for white-text contrast, use exact official cyan #20A5E0 on dark surfaces (improving white-text contrast over #2AC3FF), punch Kr 98 out in monochrome, and add a 16 px pixel-aligned Kr small variant omitting sub-pixel 98."
       ],
       "small": {
@@ -5784,7 +5784,7 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Reconstruct the two-tone h (#716F6E upper grey, #373330 lower charcoal) and two-tone E (#195C82 upper ocean blue, #45ACE0 lower sky blue) with the signature stepped left-edge notches of E against the official 34 px site favicon, 150x27 website header logo, and 200 px GitHub avatar.",
+        "Reconstruct the two-tone h (#716F6E upper grey, #373330 lower charcoal) and two-tone E (#195C82 upper ocean blue, #45ACE0 lower sky blue) against the official 34 px site favicon, 150x27 website header logo, and 200 px GitHub avatar, omitting the left-edge notches that the overlapping letter t leaves on E in the full wordmark.",
         "Wordmark reference: https://hosteons.com/images/server_images/logo.png",
         "Preserve both two-tone splits on dark backgrounds (#E5E2E0/#9C9895 and #3E92C2/#8AD5FA) and separate h and E cleanly in monochrome."
       ],
