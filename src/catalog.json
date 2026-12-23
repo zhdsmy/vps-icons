@@ -1926,20 +1926,22 @@
       "interserver.net"
     ],
     "website": "https://www.interserver.net",
-    "brandColor": "#0089FF",
-    "source": "https://www.interserver.net/assets/images/new/logo.svg",
+    "brandColor": "#287AC6",
+    "source": "https://avatars.githubusercontent.com/u/29833539?v=4",
+    "sourcePage": "https://github.com/interserver",
     "license": "Proprietary brand artwork; no open license identified",
     "quality": "redrawn",
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Redraw the S-ribbon matching the fuller calligraphic weight of the official InterServer logo, add brightened color-dark (#3DA5FF), and strengthen stroke weight on the 16/24 px small variant."
+      "Hand-draw the complete two-tone iS monogram (blue rectangular dot over bright-orange vertical stem paired with the sweeping calligraphic blue S ribbon) as clean SVG against the 400 x 400 official GitHub organization avatar (since the main site returns a bot-verification challenge).",
+      "Lift the blue (#4BA3F2) and orange (#FFA726) tones in color-dark for #111827 backgrounds and align the i bar and reinforced S ribbon to the pixel grid at 16, 24, and 32 px."
     ],
     "small": {
-      "artwork": "Use the stroke-reinforced InterServer S-ribbon at 16 and 24 px.",
-      "source": "https://www.interserver.net/assets/images/new/logo.svg"
+      "artwork": "Use the pixel-grid-aligned iS monogram with reinforced blue S ribbon at 16, 24, and 32 px.",
+      "source": "https://avatars.githubusercontent.com/u/29833539?v=4"
     },
-    "smallMax": 24
+    "smallMax": 32
   },
   {
     "slug": "virmach",
