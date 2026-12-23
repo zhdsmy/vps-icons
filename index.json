@@ -5746,12 +5746,12 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Redraw the tilted blue enclosure and five horizontal rules from the official favicon. Space the rules more widely at 16 and 24 px.",
-        "Lighten the blue gradient on dark backgrounds.",
-        "Strengthen the compact enclosure and reduce the stack to two separated horizontal rules."
+        "Reconstruct the variable-thickness organic enclosure and five staggered horizontal bars against the official 152 px favicon and crisp 750x157 white website header logo.",
+        "Restore the horizontal cyan-blue enclosure glow and alternating slate-grey/sky-blue bar gradients on light and dark backgrounds.",
+        "Strengthen the compact enclosure and simplify the inner stack to two bold separated gradient bars through 32 px."
       ],
       "small": {
-        "artwork": "Use the reinforced enclosure and two bold separated rules through 32 px.",
+        "artwork": "Use the stroke-reinforced organic enclosure and two bold separated grey-blue gradient bars through 32 px.",
         "source": "https://hostodo.com/img/favicon.png",
         "maxSize": 32
       },

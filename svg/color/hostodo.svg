@@ -1,1 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g transform="matrix(0.5450003 0 0 0.5450003 -8.602520 -12.372470)"><defs><linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2268AB"/><stop offset="1" stop-color="#49AFE2"/></linearGradient></defs><path fill="url(#brand)" d="M27 72Q27 70 30 70C44 69 54 60 66 49C81 36 91 27 103 31C116 34 122 54 122 74V89Q122 92 119 92C103 92 91 102 77 115C63 127 53 137 43 131C32 125 27 109 27 88Z M35 74V88C35 105 40 118 48 123C55 127 64 120 75 111C93 95 104 88 115 88V74C115 60 111 45 102 40C93 35 84 41 71 52C58 63 48 71 35 74Z"/><path fill="url(#brand)" d="M59 72H110V76H59Z"/><path fill="url(#brand)" d="M42 78H110V82H42Z"/><path fill="url(#brand)" d="M47 84H103V88H47Z"/><path fill="url(#brand)" d="M52 90H95V94H52Z"/><path fill="url(#brand)" d="M56 96H78V99H56Z"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="ho-fr" gradientUnits="userSpaceOnUse" x1="6" y1="32" x2="57" y2="32">
+      <stop offset="0%" stop-color="#2b77bb"/>
+      <stop offset="50%" stop-color="#3daade"/>
+      <stop offset="100%" stop-color="#2c79bd"/>
+    </linearGradient>
+    <linearGradient id="ho-gb" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#868e96"/>
+      <stop offset="48%" stop-color="#3ca7dc"/>
+      <stop offset="100%" stop-color="#3082c3"/>
+    </linearGradient>
+    <linearGradient id="ho-bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2e7fc1"/>
+      <stop offset="52%" stop-color="#3ca7dc"/>
+      <stop offset="100%" stop-color="#8a939b"/>
+    </linearGradient>
+    <linearGradient id="ho-bb" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3180c2"/>
+      <stop offset="50%" stop-color="#3daade"/>
+      <stop offset="100%" stop-color="#3383c4"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#ho-fr)" fill-rule="evenodd" d="M43.87 4C56.94 1.96 58.4 23.09 57.76 37.6C49.56 37.93 46.03 41.06 41.18 44.77C34.36 50 28.65 59.45 18.78 60C6.45 60.69 5.26 41.26 5.79 26.4C15.74 25.82 19.68 21.29 25.5 16.54C31.02 12.05 35.99 5.23 43.87 4Z M42.08 8.48C52.31 6.94 54.87 25.7 53.28 36.7C46.54 37.06 43.29 39.76 39.39 42.98C34.2 47.26 29.81 53.26 22.82 55.07C10.22 58.33 10.55 39.13 9.82 27.74C17.21 26.27 20.76 23.79 25.5 19.68C30.41 15.43 34.89 9.56 42.08 8.48Z"/>
+  <rect x="23.26" y="26.4" width="27.78" height="2.24" fill="url(#ho-gb)"/>
+  <rect x="14.3" y="29.54" width="36.74" height="2.24" fill="url(#ho-bg)"/>
+  <rect x="16.99" y="32.67" width="30.47" height="2.24" fill="url(#ho-gb)"/>
+  <rect x="18.78" y="35.81" width="24.64" height="2.24" fill="url(#ho-bb)"/>
+  <rect x="21.92" y="38.94" width="11.65" height="2.24" fill="url(#ho-bg)"/>
+</svg>
