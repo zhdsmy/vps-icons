@@ -7824,15 +7824,16 @@
       ],
       "website": "https://wap.ac",
       "brandColor": "#2D5C7A",
-      "source": "https://wap.ac/favicon.ico",
+      "source": "https://wap.ac/templates/wapac2/img/wap-ac-original.jpg",
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Rebuild the blue W, charcoal A and purple P of the domain favicon. Use its W for the two smallest marks."
+        "Rebuild the bold rounded steel-blue W, charcoal A and purple P wordmark as clean geometric SVG against the official 640 x 640 site logo, using Nano Banana redraws as shape reference.",
+        "Preserve uniform rounded corners, crisp inner counters and clean inter-letter separation across light, dark and monochrome variants."
       ],
       "small": {
-        "artwork": "Use the blue initial W at 16 and 24 px.",
-        "source": "https://wap.ac/favicon.ico",
+        "artwork": "Use the rebuilt geometric steel-blue W initial centered at 16–24 px.",
+        "source": "https://wap.ac/templates/wapac2/img/wap-ac-original.jpg",
         "maxSize": 24
       },
       "variants": {

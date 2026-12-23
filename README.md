@@ -400,7 +400,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/zovps.png) | Ciyun Data · 慈云数据 | — | [`zovps`](svg/color/zovps.svg) | [✓](svg/color-dark/zovps.svg) | — | redrawn | [↗](https://www.ciyundata.com/favicon.ico) |
 | ![](png/color/24/666clouds.png) | 666Clouds · 六六云 | — | [`666clouds`](svg/color/666clouds.svg) | — | — | redrawn | [↗](https://www.666clouds.com/favicon.ico) |
 | ![](png/color/24/v5-server.png) | V5 Server | — | [`v5-server`](svg/color/v5-server.svg) | [✓](svg/color-dark/v5-server.svg) | — | redrawn | [↗](https://v5.net/favicon.ico) |
-| ![](png/color/24/wap-ac.png) | wap.ac | — | [`wap-ac`](svg/color/wap-ac.svg) | [✓](svg/color-dark/wap-ac.svg) | [≤24](svg/small/color/wap-ac.svg) | redrawn | [↗](https://wap.ac/favicon.ico) |
+| ![](png/color/24/wap-ac.png) | wap.ac | — | [`wap-ac`](svg/color/wap-ac.svg) | [✓](svg/color-dark/wap-ac.svg) | [≤24](svg/small/color/wap-ac.svg) | redrawn | [↗](https://wap.ac/templates/wapac2/img/wap-ac-original.jpg) |
 | ![](png/color/24/highendnetwork.png) | HighEndNetwork | — | [`highendnetwork`](svg/color/highendnetwork.svg) | [✓](svg/color-dark/highendnetwork.svg) | [≤32](svg/small/color/highendnetwork.svg) | redrawn | [↗](https://t.me/highendnetwork) |
 | ![](png/color/24/wepc.png) | WePC | 车库云 | [`wepc`](svg/color/wepc.svg) | [✓](svg/color-dark/wepc.svg) | — | redrawn | [↗](https://wepc.au/assets/img/logo.png) |
 | ![](png/color/24/boil.png) | Boil Cloud | — | [`boil`](svg/color/boil.svg) | [✓](svg/color-dark/boil.svg) | [≤24](svg/small/color/boil.svg) | redrawn | [↗](https://cloud.boil.network/assets/img/logo.png) |
