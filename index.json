@@ -4826,15 +4826,17 @@
       ],
       "website": "https://www.hosteurope.de",
       "brandColor": "#237D84",
-      "source": "https://www.hosteurope.de/blog/wp-content/themes/he-blog/_icons/apple-touch-icon.png",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Logo-HostEurope-Contrast-2025.svg",
       "license": "Proprietary brand artwork; no open license identified",
-      "quality": "redrawn",
+      "quality": "vector",
       "processing": [
-        "Rebuild the H monogram from the official blog touch icon: two uprights, two short crossbars and its teal-to-green ink."
+        "Extract the four official H monogram paths from the Host Europe press vector (cross-checked against the 60 px and 196 px blog icons) and normalize them symmetrically to 56 units height.",
+        "Apply the diagonal slate-teal-to-green brand gradient sampled from the official touch icon, add a lifted diagonal gradient in color-dark, and add a 16 px pixel-aligned small variant so both horizontal crossbars remain cleanly separated."
       ],
       "small": {
-        "artwork": "Use the isolated brand symbol at 16 px.",
-        "source": "https://www.hosteurope.de/blog/wp-content/themes/he-blog/_icons/apple-touch-icon.png"
+        "artwork": "Use a 16 px pixel-aligned four-bar H monogram so both horizontal crossbars stay clearly separated.",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Logo-HostEurope-Contrast-2025.svg",
+        "maxSize": 16
       },
       "variants": {
         "svg": [

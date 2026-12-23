@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="he-gs" gradientUnits="userSpaceOnUse" x1="8" y1="60" x2="56" y2="4">
+      <stop offset="0%" stop-color="#1d5670"/>
+      <stop offset="52%" stop-color="#248384"/>
+      <stop offset="100%" stop-color="#48a67c"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#he-gs)">
+    <rect x="8" y="4" width="8" height="56" rx="0.5"/>
+    <rect x="48" y="4" width="8" height="56" rx="0.5"/>
+    <rect x="20" y="22" width="24" height="6" rx="0.5"/>
+    <rect x="20" y="36" width="24" height="6" rx="0.5"/>
+  </g>
+</svg>
