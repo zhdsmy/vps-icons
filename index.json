@@ -7712,10 +7712,11 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Redraw the central cloud mascot and its squinting face from the MoeCloud header, deepening the light-mode cloud tint and cyan outline for white-background contrast."
+        "Reconstruct the standalone central four-lobe kawaii cloud mascot from the official 1865 x 548 header logo using circle-fitted arcs, smoothly completing the lower-left puff behind the wordmark and using Nano Banana redraws as completion reference.",
+        "Restore the signature broken sky-cyan outline, flush right-side cel-shaded cyan crescents, squinting > < eyes and hollow laughing mouth across light, dark and monochrome variants, with a pixel-aligned heavier small variant through 32 px."
       ],
       "small": {
-        "artwork": "Use a heavier cloud outline and facial features through 32 px.",
+        "artwork": "Use the four-lobe cloud mascot with heavier pixel-aligned outline and bold > < squinting face through 32 px.",
         "source": "https://lite.moe/assets/img/logo.png",
         "maxSize": 32
       },
