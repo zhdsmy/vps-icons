@@ -5643,10 +5643,10 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Reconstruct the two straight-sided strokes of the W from the left of the official WePC lockup. Lift the indigo on dark backgrounds."
+      "Rebuild the two parallel-sided strokes of the W from the official 1500x775 WePC lockup with exact matched diagonal slope, equal bar width, and uniform parallel gap; lift the midnight indigo to #8172FF blue-violet and the blue to #3CA2F8 on dark backgrounds."
     ],
     "small": {
-      "artwork": "Use the standalone brand symbol at 16 px.",
+      "artwork": "Use the standalone geometric W emblem at all sizes.",
       "source": "https://wepc.au/assets/img/logo.png"
     }
   },
