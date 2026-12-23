@@ -7020,15 +7020,15 @@
       ],
       "website": "https://orangevps.com",
       "brandColor": "#FC5000",
-      "source": "https://orangevps.com/wp-content/uploads/2026/06/cropped-IMG_3369-180x180.png",
+      "source": "https://orangevps.com/wp-content/uploads/2026/06/cropped-IMG_3369.png",
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Trace the three diagonal strokes and detached dot from the official touch icon."
+        "Reconstruct the three parallel 45-degree capsules and detached circular dot from the 512 x 512 official mark using exact uniform stroke width, symmetric spacing, and true semicircular arcs in brand orange (#FC5000)."
       ],
       "small": {
-        "artwork": "Use the standalone brand mark at 16 px.",
-        "source": "https://orangevps.com/wp-content/uploads/2026/06/cropped-IMG_3369-180x180.png"
+        "artwork": "Use the standalone geometric brand mark at sidebar sizes.",
+        "source": "https://orangevps.com/wp-content/uploads/2026/06/cropped-IMG_3369.png"
       },
       "variants": {
         "svg": [
