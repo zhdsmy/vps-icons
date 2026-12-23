@@ -5193,12 +5193,14 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Trace the hexagonal cloud emblem from the official ByteVirt channel avatar (checked against https://bytevirt.com/assets/img/logo.png), keeping the inner cloud cutout open across all sizes."
+      "Reconstruct the concentric 6-fold symmetric rounded hexagons and 4-arc cloud outline cutout from the official ByteVirt channel avatar (checked against https://bytevirt.com/assets/img/logo.png), keeping lightened blue (#91A1FF) in color-dark.",
+      "Provide a bolder ring and wider open cloud cutout through 32 px so the outline stays crisp at small sizes."
     ],
     "small": {
-      "artwork": "Use the standalone hexagonal cloud emblem with open cloud and channel cutouts at sidebar sizes.",
+      "artwork": "Use the bold symmetric hexagonal cloud emblem with a thicker outer ring and wider cloud cutout through 32 px.",
       "source": "https://t.me/bytevirt"
-    }
+    },
+    "smallMax": 32
   },
   {
     "slug": "bestvm",

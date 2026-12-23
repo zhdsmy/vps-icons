@@ -4,9 +4,9 @@
 
 Self-contained cloud, VPS, hosting, and generic infrastructure icons for monitoring dashboards, status pages, directories, and documentation. Load directly via jsDelivr CDN or self-host offline.
 
-当前共收录 **263** 个图标（`vector` 172 · `redrawn` 91；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**142** 个含小尺寸专版）。
+当前共收录 **263** 个图标（`vector` 172 · `redrawn` 91；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**143** 个含小尺寸专版）。
 
-Currently **263** icons (172 `vector`, 91 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **142** compact small masters).
+Currently **263** icons (172 `vector`, 91 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **143** compact small masters).
 
 [![全部图标预览（上：浅色背景，下：深色背景） / All icons on light and dark backgrounds](preview.png)](https://zhdsmy.github.io/vps-icons/preview.html)
 
@@ -386,7 +386,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/acckcloud.png) | ACCK Cloud | — | [`acckcloud`](svg/color/acckcloud.svg) | [✓](svg/color-dark/acckcloud.svg) | [≤24](svg/small/color/acckcloud.svg) | vector | [↗](https://acck.io/assets/HomeDefault-BGAv2I4p.js) |
 | ![](png/color/24/desivps.png) | DesiVPS | — | [`desivps`](svg/color/desivps.svg) | [✓](svg/color-dark/desivps.svg) | [≤32](svg/small/color/desivps.svg) | redrawn | [↗](https://www.desivps.com/assets/img/logo.png) |
 | ![](png/color/24/halocloud.png) | HaloCloud | — | [`halocloud`](svg/color/halocloud.svg) | [✓](svg/color-dark/halocloud.svg) | [≤24](svg/small/color/halocloud.svg) | redrawn | [↗](https://my.halocloud.net/favicon.ico) |
-| ![](png/color/24/bytevirt.png) | ByteVirt | — | [`bytevirt`](svg/color/bytevirt.svg) | [✓](svg/color-dark/bytevirt.svg) | — | redrawn | [↗](https://t.me/bytevirt) |
+| ![](png/color/24/bytevirt.png) | ByteVirt | — | [`bytevirt`](svg/color/bytevirt.svg) | [✓](svg/color-dark/bytevirt.svg) | [≤32](svg/small/color/bytevirt.svg) | redrawn | [↗](https://t.me/bytevirt) |
 | ![](png/color/24/bestvm.png) | BestVM | 富婆 | [`bestvm`](svg/color/bestvm.svg) | [✓](svg/color-dark/bestvm.svg) | — | redrawn | [↗](https://bestvm.cloud/modules/addons/brand_switcher/assets/bestvm.cloud/logo.png) |
 | ![](png/color/24/rabisu.png) | Rabisu | — | [`rabisu`](svg/color/rabisu.svg) | [✓](svg/color-dark/rabisu.svg) | [≤24](svg/small/color/rabisu.svg) | redrawn | [↗](https://www.rabisu.com/images/favicon.png) |
 | ![](png/color/24/tokyonline.png) | Tokyonline | — | [`tokyonline`](svg/color/tokyonline.svg) | [✓](svg/color-dark/tokyonline.svg) | — | redrawn | [↗](https://www.tokyonline.com/favicon.ico) |
