@@ -1039,14 +1039,14 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Hand-draw and optically center the blue cloud and white cartoon dog head as clean SVG against the 320 x 320 official Telegram channel avatar and 128 x 128 transparent official logo (https://assets.dogyun.com/home/img/logo-128px.png).",
-      "Add a white outer contour around the snout and ears in color-dark for dark surfaces, punch out the dog face via evenodd for monochrome, and provide a bolder 16/24 px small variant."
+      "Hand-draw the blue cloud and white cartoon dog head with pale grey back shading as clean SVG against the 320 x 320 official Telegram avatar (dropping the text below and cross-checking transparency against https://assets.dogyun.com/home/img/logo-128px.png), matching the official fine black outline weight, distinct separated upright ears with inner ticks, round black nose with a white crescent highlight arc, and continuous jaw-to-neck contour.",
+      "Add a crisp white outer contour along the protruding snout, nose, and ears in color-dark for #111827 backgrounds, punch out the dog head via evenodd for monochrome, and provide a stroke-reinforced 16/24/32 px small variant."
     ],
     "small": {
-      "artwork": "Use the bolder DogYun mascot mark with reinforced contours at 16 and 24 px.",
+      "artwork": "Use the stroke-reinforced DogYun mascot mark with bold separated ears and round nose at 16, 24, and 32 px.",
       "source": "https://t.me/dogyun"
     },
-    "smallMax": 24
+    "smallMax": 32
   },
   {
     "slug": "misaka",
