@@ -4,9 +4,9 @@
 
 Self-contained cloud, VPS, hosting, and generic infrastructure icons for monitoring dashboards, status pages, directories, and documentation. Load directly via jsDelivr CDN or self-host offline.
 
-当前共收录 **263** 个图标（`vector` 173 · `redrawn` 90；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**148** 个含小尺寸专版）。
+当前共收录 **263** 个图标（`vector` 173 · `redrawn` 90；全部提供 SVG 与 8 档 PNG；**217** 个含深色变体，**149** 个含小尺寸专版）。
 
-Currently **263** icons (173 `vector`, 90 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **148** compact small masters).
+Currently **263** icons (173 `vector`, 90 `redrawn`; all with SVG + 8 PNG sizes; **217** dark variants, **149** compact small masters).
 
 [![全部图标预览（上：浅色背景，下：深色背景） / All icons on light and dark backgrounds](preview.png)](https://zhdsmy.github.io/vps-icons/preview.html)
 
@@ -215,7 +215,7 @@ English and Chinese names appear together when they differ. The next column list
 | ![](png/color/24/buyvm.png) | BuyVM | — | [`buyvm`](svg/color/buyvm.svg) | [✓](svg/color-dark/buyvm.svg) | [≤24](svg/small/color/buyvm.svg) | redrawn | [↗](https://manage.buyvm.net/assets/img/login/logo.png) |
 | ![](png/color/24/hosthatch.png) | HostHatch | — | [`hosthatch`](svg/color/hosthatch.svg) | [✓](svg/color-dark/hosthatch.svg) | [≤24](svg/small/color/hosthatch.svg) | vector | [↗](https://hosthatch.com/images/favicon.svg) |
 | ![](png/color/24/cloudcone.png) | CloudCone | CC | [`cloudcone`](svg/color/cloudcone.svg) | [✓](svg/color-dark/cloudcone.svg) | [≤32](svg/small/color/cloudcone.svg) | redrawn | [↗](https://cloudcone.com/wp-content/uploads/2017/05/cloudcone-logo-full.png) |
-| ![](png/color/24/racknerd.png) | RackNerd | RN | [`racknerd`](svg/color/racknerd.svg) | [✓](svg/color-dark/racknerd.svg) | — | redrawn | [↗](https://www.racknerd.com/favicon.png) |
+| ![](png/color/24/racknerd.png) | RackNerd | RN | [`racknerd`](svg/color/racknerd.svg) | [✓](svg/color-dark/racknerd.svg) | [≤24](svg/small/color/racknerd.svg) | redrawn | [↗](https://www.racknerd.com/favicon.png) |
 | ![](png/color/24/greencloud.png) | GreenCloud | 绿云 | [`greencloud`](svg/color/greencloud.svg) | — | [≤24](svg/small/color/greencloud.svg) | redrawn | [↗](https://greencloudvps.com/img/site/logo.png) |
 | ![](png/color/24/hostdare.png) | HostDare | — | [`hostdare`](svg/color/hostdare.svg) | — | [≤24](svg/small/color/hostdare.svg) | redrawn | [↗](https://www.hostdare.com/img/logo.jpg) |
 | ![](png/color/24/v-ps.png) | V.PS | 小秘书 | [`v-ps`](svg/color/v-ps.svg) | [✓](svg/color-dark/v-ps.svg) | [≤24](svg/small/color/v-ps.svg) | vector | [↗](https://v.ps/favicon.svg) |

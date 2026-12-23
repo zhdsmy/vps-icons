@@ -1110,12 +1110,13 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Hand-draw the two rounded horizontal bars and nerd glasses on a transparent background against the 256 x 256 official favicon.",
-        "Match the official dark-surface palette (bright cyan-blue bars and white glasses) from https://www.racknerd.com/images/logo-light.png in color-dark."
+        "Hand-draw the top and bottom rounded-rectangle azure bars (rx 4, not full pill capsules) and centered navy nerd glasses with a wider, gentler arched bridge as exact bilateral-symmetric SVG against the 256 x 256 official favicon.",
+        "Match the official dark-surface palette (bright cyan-blue bars and white glasses) from https://www.racknerd.com/images/logo-light.png in color-dark, and provide a pixel-grid-aligned 16/24 px small variant with a reinforced bridge."
       ],
       "small": {
-        "artwork": "Use the primary graphic mark at 16 px.",
-        "source": "https://www.racknerd.com/favicon.png"
+        "artwork": "Use pixel-grid-aligned rounded-rectangle bars and reinforced glasses bridge at 16 and 24 px.",
+        "source": "https://www.racknerd.com/favicon.png",
+        "maxSize": 24
       },
       "variants": {
         "svg": [
