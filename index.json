@@ -8532,15 +8532,15 @@
       ],
       "website": "https://ai.ugreen.com/",
       "brandColor": "#007934",
-      "source": "https://ai.ugreen.com/cdn/shop/files/favicon_green.png?crop=center&height=32&v=1776422247&width=32",
+      "source": "https://nas.ugreen.com/cdn/shop/files/icon-400_400_24f5bd2b-15a8-467b-9ac4-900c4270ae9c.png?v=1788520750",
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Rebuild the 50-unit green tile and use Potrace on the four white leaf shapes of the official NAS storefront favicon. Cut the same leaves out in monochrome."
+        "Rebuild the 56-unit rounded green tile (rx 7.8) and four exact mirror-symmetric white leaves with C1-tangent elliptical arcs from the official 400x400 UGREEN NAS storefront icon. Cut the same leaves out with evenodd in monochrome."
       ],
       "small": {
-        "artwork": "Use the isolated emblem at sidebar sizes.",
-        "source": "https://ai.ugreen.com/cdn/shop/files/favicon_green.png?crop=center&height=32&v=1776422247&width=32"
+        "artwork": "Use the isolated symmetrical four-leaf tile at all sizes.",
+        "source": "https://nas.ugreen.com/cdn/shop/files/icon-400_400_24f5bd2b-15a8-467b-9ac4-900c4270ae9c.png?v=1788520750"
       },
       "variants": {
         "svg": [
