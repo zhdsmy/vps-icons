@@ -832,10 +832,11 @@
     "format": "svg",
     "hasDark": false,
     "processing": [
-      "Hand-draw the ascending green cloud with trailing speed bars as clean SVG against the official header logo, centered vertically on the 64-unit canvas with wider simplified speed slots at 16 and 24 px."
+      "Hand-draw the three ascending circular green cloud puffs, three stepped rounded-corner rectangular server bays with top-left rectangular LED dashes, and circularly contoured right bar ends as exact geometric SVG against the 906 x 96 official header logo (left mark 225 x 96).",
+      "Align the three server bay dividers cleanly to the 32 px pixel grid and provide a bold two-bay simplified small variant at 16 and 24 px."
     ],
     "small": {
-      "artwork": "Use the centered speed-cloud with wider simplified slots at 16 and 24 px.",
+      "artwork": "Use the three-puff green cloud with two bold simplified server bays and circular right contour at 16 and 24 px.",
       "source": "https://greencloudvps.com/img/site/logo.png"
     },
     "smallMax": 24
