@@ -772,14 +772,14 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Hand-draw the metallic grey circular ring, diagonal green orbital swoosh, and top-right spear tip as clean geometric SVG against the 1120 x 1032 official full logo (cross-checked with the 256 x 256 GitHub avatar).",
-      "Separate the ribbon and ring with a crisp cutout channel, add a brightened color-dark variant for dark backgrounds, and provide a centered 16/24 px small variant with a reinforced spear tip."
+      "Hand-draw the complete continuous cool-grey circular ring, slate underside shadow strip, diagonal green orbital ribbon with its recessed lower-left inner hook, and top-right spear tip as clean geometric SVG against the 1120 x 1032 official full logo (cropping out the wordmark below).",
+      "Carve the exact transparent cutout moat wrapping around the green ribbon while preserving the intact right-side ring bridge, add a brightened color-dark variant for #111827 backgrounds, and provide a 16/24/32 px small variant with a reinforced spear tip and wider moat."
     ],
     "small": {
-      "artwork": "Use the centered CloudCone emblem with a reinforced spear tip at 16 and 24 px.",
+      "artwork": "Use the complete CloudCone orbital mark with a reinforced spear tip and slightly wider cutout moat at 16, 24, and 32 px.",
       "source": "https://cloudcone.com/wp-content/uploads/2017/05/cloudcone-logo-full.png"
     },
-    "smallMax": 24
+    "smallMax": 32
   },
   {
     "slug": "racknerd",
