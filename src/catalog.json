@@ -5297,10 +5297,11 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Trace the continuous YT cloud mark. Preserve the cyan-to-blue sweep of the original."
+      "Reconstruct the three-part YT cloud mark from the 512 x 512 official logo using exact concentric circular arcs for the left, top, and right cloud lobes and a diagonal bottom-left cyan (#00B4D8) to top-right royal-blue (#1A499C) gradient, with lifted cyan-blue stops in color-dark.",
+      "Thicken and slightly heighten the YT cloud mark through 24 px for crisp sidebar legibility."
     ],
     "small": {
-      "artwork": "Thicken and slightly heighten the YT cloud mark through 24 px.",
+      "artwork": "Use the thickened, slightly heightened YT cloud mark through 24 px.",
       "source": "https://yt.net/logo.png"
     },
     "smallMax": 24
