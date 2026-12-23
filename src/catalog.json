@@ -6391,10 +6391,11 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Trace the orange seed lettering and the white net counters from the service header. Reconstruct its tapered teal screen and omit the neighboring page decoration."
+      "Rebuild the bold orange seed lettering, tapered teal-jade gradient screen and white net letters as clean geometric SVG against the official 163 x 45 header logo, using Nano Banana redraws as shape reference.",
+      "Eliminate traced perimeter speckle artifacts so dark-surface variants render with crisp edges and omit neighboring header decoration."
     ],
     "small": {
-      "artwork": "Keep the original teal net panel and its three white letters through 32 px.",
+      "artwork": "Use the rebuilt tapered teal net screen with enlarged bold white net lettering through 32 px.",
       "source": "https://service.seed.net.tw/images/hd_sn_logo.gif"
     },
     "smallMax": 32
