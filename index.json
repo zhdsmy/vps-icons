@@ -4005,15 +4005,15 @@
         "akko cloud"
       ],
       "website": "https://www.akkocloud.com/",
-      "brandColor": "#FFBFF1",
+      "brandColor": "#FABEED",
       "source": "https://www.akkocloud.com/templates/akko/assets/img/logo-1.png",
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Reconstruct the letter outlines and rounded panel from the official wordmark. Use deep rose on light backgrounds, the original pink on dark backgrounds, and transparent counterforms in monochrome."
+        "Hand-reconstruct the bold AkkoCloud letterforms and crisp-cornered rounded badge against the live official website header PNG (387x109), using deep rose #AB3683 on light surfaces, exact official pink #FABEED on dark surfaces, and transparent cutouts in monochrome."
       ],
       "small": {
-        "artwork": "Use the same leading A at 16, 24 and 32 px, enlarged to the optical box.",
+        "artwork": "Use the symmetric redrawn leading A enlarged to the 56-unit optical box at 16, 24, and 32 px.",
         "source": "https://www.akkocloud.com/templates/akko/assets/img/logo-1.png",
         "maxSize": 32
       },
