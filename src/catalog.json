@@ -4600,10 +4600,10 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Trace the circular signal mark at the left of the official NetEase Shufan header; cross-check the shape against the product favicon."
+      "Rebuild the circular crimson signal mark with exact concentric circular ring arcs, semicircular rounded caps and uniform-width rounded-join pulse waveform as clean geometric SVG against the official 435 x 180 header logo, using Nano Banana redraws as shape reference."
     ],
     "small": {
-      "artwork": "Use the isolated brand mark at sidebar sizes.",
+      "artwork": "Use the rebuilt circular signal mark at all sizes.",
       "source": "https://nos.netease.com/cloud-website-bucket/202602051555382d6deb18-efae-4b5d-bd00-a47e6d622a5e.png"
     }
   },
