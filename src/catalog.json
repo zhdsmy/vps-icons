@@ -4113,9 +4113,9 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Redraw the grey h and two-tone blue E from the domain favicon. The HostEONS status-page lockup confirms the lettering and colors.",
-      "Wordmark reference: https://psp-logos.uptimerobot.com/logos/653791-1541925718.jpg",
-      "Deepen the lower blue bars of the E on white so both halves of the letter stay visible."
+      "Reconstruct the two-tone h (#716F6E upper grey, #373330 lower charcoal) and two-tone E (#195C82 upper ocean blue, #45ACE0 lower sky blue) with the signature stepped left-edge notches of E against the official 34 px site favicon, 150x27 website header logo, and 200 px GitHub avatar.",
+      "Wordmark reference: https://hosteons.com/images/server_images/logo.png",
+      "Preserve both two-tone splits on dark backgrounds (#E5E2E0/#9C9895 and #3E92C2/#8AD5FA) and separate h and E cleanly in monochrome."
     ],
     "small": {
       "artwork": "Use the standalone brand mark at 16 px.",
