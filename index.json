@@ -6991,10 +6991,10 @@
       "license": "Proprietary brand artwork; no open license identified",
       "quality": "redrawn",
       "processing": [
-        "Rebuild the stacked angular ribbons of the domain favicon with their two orange inks."
+        "Reconstruct the isometric hexagonal stack from the official favicon (logo3.png) with exact 30-degree geometry, 180-degree symmetry, smooth circular-arc corner fillets, and the original two-tone orange inks (#FF8000 and #FF5500)."
       ],
       "small": {
-        "artwork": "Use the standalone brand mark at 16 px.",
+        "artwork": "Use the standalone isometric brand mark at sidebar sizes.",
         "source": "https://cn.raksmart.com/static/images/logo3.png"
       },
       "variants": {
