@@ -2464,10 +2464,10 @@
     "format": "svg",
     "hasDark": true,
     "processing": [
-      "Reconstruct the arched cap, reflection, shaded base, rising peak and stepped trail of the official mark. Use brightened gradients on dark surfaces and vertically boost a cleaner silhouette without jagged trail steps through 24 px."
+      "Redraw the left cloud dome with its translucent crescent highlight, shaded lower wave, cyan floor wedge, cyan-to-emerald stylized A arch with its parallelogram tail cutout, and three individually shaded trailing pixel blocks from the official 776x186 logo. Brighten dark-mode gradients and provide a vertically boosted compact master through 24 px."
     ],
     "small": {
-      "artwork": "Vertically boost the core cloud-peak mark with a clean wing edge and omit trailing micro-dots at 16–24 px.",
+      "artwork": "Vertically boost the core cloud-and-A silhouette with a clean diagonal wing and omit trailing micro-blocks at 16–24 px.",
       "source": "https://www.lcayun.com/themes/web/LcayunM1/assets/img/logo.png"
     },
     "smallMax": 24

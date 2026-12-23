@@ -1,38 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
-    <linearGradient id="cap" gradientUnits="userSpaceOnUse" x1="0" y1="22" x2="0" y2="33.5">
+    <linearGradient id="cap" gradientUnits="userSpaceOnUse" x1="27" y1="20" x2="27" y2="33.4">
       <stop offset="0" stop-color="#00aeef"/>
-      <stop offset=".48" stop-color="#007dc2"/>
+      <stop offset=".52" stop-color="#007ac0"/>
+      <stop offset="1" stop-color="#253a91"/>
+    </linearGradient>
+    <linearGradient id="gleam" gradientUnits="userSpaceOnUse" x1="22.8" y1="21.9" x2="26.6" y2="24.8">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".42" stop-color="#b6ebff" stop-opacity=".76"/>
+      <stop offset="1" stop-color="#00a8ec" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="base" gradientUnits="userSpaceOnUse" x1="16" y1="32" x2="16" y2="44">
+      <stop offset="0" stop-color="#0076bb"/>
+      <stop offset=".55" stop-color="#0055a2"/>
       <stop offset="1" stop-color="#2a3890"/>
     </linearGradient>
-    <linearGradient id="gleam" gradientUnits="userSpaceOnUse" x1="23" y1="21" x2="25" y2="24">
-      <stop offset="0" stop-color="#08a5e0"/>
-      <stop offset=".49" stop-color="#c3efff"/>
-      <stop offset="1" stop-color="#0098db"/>
-    </linearGradient>
-    <linearGradient id="base" gradientUnits="userSpaceOnUse" x1="0" y1="32" x2="0" y2="44">
-      <stop offset="0" stop-color="#0079bd"/>
-      <stop offset=".55" stop-color="#005ca5"/>
-      <stop offset="1" stop-color="#2a388f"/>
-    </linearGradient>
-    <linearGradient id="floor" gradientUnits="userSpaceOnUse" x1="23" y1="0" x2="45.5" y2="0">
+    <linearGradient id="floor" gradientUnits="userSpaceOnUse" x1="22.5" y1="41.4" x2="45.6" y2="41.4">
       <stop offset="0" stop-color="#00aeef"/>
-      <stop offset="1" stop-color="#0063ad"/>
+      <stop offset=".5" stop-color="#0089cc"/>
+      <stop offset="1" stop-color="#0060aa"/>
     </linearGradient>
-    <linearGradient id="spire" gradientUnits="userSpaceOnUse" x1="36" y1="24" x2="42" y2="43">
+    <linearGradient id="spireL" gradientUnits="userSpaceOnUse" x1="34" y1="23.8" x2="34" y2="37.1">
       <stop offset="0" stop-color="#00aeef"/>
-      <stop offset=".64" stop-color="#00b59c"/>
+      <stop offset=".56" stop-color="#00b1b6"/>
+      <stop offset="1" stop-color="#29b673"/>
+    </linearGradient>
+    <linearGradient id="spireR" gradientUnits="userSpaceOnUse" x1="45" y1="23.7" x2="45" y2="41.9">
+      <stop offset="0" stop-color="#00aeef"/>
+      <stop offset=".58" stop-color="#00b2a4"/>
       <stop offset="1" stop-color="#2ab673"/>
     </linearGradient>
-    <linearGradient id="trail" gradientUnits="userSpaceOnUse" x1="0" y1="41" x2="0" y2="44">
-      <stop offset="0" stop-color="#00aecd"/>
-      <stop offset="1" stop-color="#2bb677"/>
+    <linearGradient id="blk1" gradientUnits="userSpaceOnUse" x1="47.4" y1="41.35" x2="47.4" y2="42.95">
+      <stop offset="0" stop-color="#00b2a4"/>
+      <stop offset="1" stop-color="#00b29b"/>
+    </linearGradient>
+    <linearGradient id="blk2" gradientUnits="userSpaceOnUse" x1="53.9" y1="42.25" x2="53.9" y2="44">
+      <stop offset="0" stop-color="#00aeef"/>
+      <stop offset=".5" stop-color="#00b0bd"/>
+      <stop offset="1" stop-color="#1cb57a"/>
+    </linearGradient>
+    <linearGradient id="blk3" gradientUnits="userSpaceOnUse" x1="57.8" y1="41" x2="57.8" y2="42.7">
+      <stop offset="0" stop-color="#00aeef"/>
+      <stop offset=".5" stop-color="#00b0bf"/>
+      <stop offset="1" stop-color="#16b57d"/>
     </linearGradient>
   </defs>
-  <path d="M18.75 32.2C17.6 26.4 22.7 20.1 29.4 20.1 32.1 19.8 34.2 20.6 36.4 21.85 30.4 23.2 27.5 27.1 28.6 33.5Z" fill="url(#cap)"/>
-  <path d="M20.0 27.7C21.0 23.9 24.1 21.1 30.1 20.6 26.3 22 23 25.5 20.0 27.7Z" fill="url(#gleam)"/>
-  <path d="M4 44C6.8 36.4 11.7 32.1 18.6 32.1L28.6 33.4C25.5 34.2 23.4 36.2 22.8 39.1 22.2 42 25.3 43.8 32.6 44Z" fill="url(#base)"/>
-  <path d="M22.9 38.9H41L45.6 44H32.1C25.8 43.95 21.3 42.3 22.9 38.9Z" fill="url(#floor)"/>
-  <path d="M27 37.2C27.5 35.3 29.1 33.8 31.3 33.3 30.5 29.7 31.9 25.2 37.5 23.85L52.5 37.9H51.25L53.2 39.5H54.7L56 40.6H54.1L55.6 41.8H52.1L50.5 40.4H47.9L46 38.75H48.4L50 40.05H51.9L50.1 38.25H47.8L45.95 38.25 48.7 40.9H45.9L35.15 26.4C33.4 28.7 33.45 31.1 34.3 32.9L35.6 33.05H38.9L40.55 35.2H33.1Q32.65 36.1 32.5 37.2Z" fill="url(#spire)"/>
-  <path d="M45.6 41.4H47.9L49.4 43.05H47.1Z M51.9 42.25H54.3L56.1 44H53.45Z M55.8 41.05H58.0L59.95 42.65H57.5Z" fill="url(#trail)"/>
+  <path d="M22.2 38.82H40.95L45.55 44H22.2Z" fill="url(#floor)"/>
+  <path d="M18.75 32.5C18.0 28.2 19.55 23.9 23.1 21.55 25.6 19.95 28.4 19.8 31.3 20.0 33.4 20.15 35.0 20.85 36.5 21.75 31.6 22.95 28.05 26.25 28.2 30.85 28.25 31.95 28.35 32.85 28.5 33.6Z" fill="url(#cap)"/>
+  <path d="M30.2 20.55C25.2 20.85 21.45 23.45 19.85 27.6 22.15 25.45 25.65 22.85 30.2 20.55Z" fill="url(#gleam)"/>
+  <path d="M4 44C6.0 36.8 10.6 31.85 18.75 31.95 22.2 32.0 25.6 32.6 28.45 33.25 25.15 34.05 23.25 36.1 22.68 38.75 22.22 40.7 23.38 42.3 26.4 43.28 28.0 43.78 29.8 43.94 31.8 44Z" fill="url(#base)"/>
+  <path d="M37.55 23.68C32.35 25.0 30.55 28.7 31.05 33.15 28.65 33.9 27.35 35.35 26.95 37.05H32.5C32.6 36.32 32.76 35.68 32.95 35.18H40.48L38.95 33.12H34.45C33.4 31.2 33.3 28.4 35.3 26.25L37.9 29.6Z" fill="url(#spireL)"/>
+  <path fill-rule="evenodd" d="M37.55 23.68 52.45 37.75H51.15L52.8 39.46H54.7L55.98 40.52H54.18L55.58 41.88H49.5L48.55 40.68H45.95L35.2 26.25 37.0 23.85ZM47.62 38.62H50.25L51.82 40.18H49.28Z" fill="url(#spireR)"/>
+  <path d="M45.5 41.35H47.95L49.42 42.95H46.92Z" fill="url(#blk1)"/>
+  <path d="M51.85 42.25H54.32L56.1 44H53.6Z" fill="url(#blk2)"/>
+  <path d="M55.72 41H58.2L59.92 42.68H57.45Z" fill="url(#blk3)"/>
 </svg>
